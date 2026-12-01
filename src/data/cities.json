@@ -351,18 +351,13 @@
       "isCapital": false
     },
     {
-      "name": "Eisenzicken",
-      "adminName": "Burgenland",
+      "name": "Feldkirch",
+      "adminName": "Vorarlberg",
       "isCapital": false
     },
     {
       "name": "Graz",
       "adminName": "Styria",
-      "isCapital": false
-    },
-    {
-      "name": "Innsbruck",
-      "adminName": "Tyrol",
       "isCapital": false
     },
     {
@@ -378,6 +373,11 @@
     {
       "name": "Salzburg",
       "adminName": "Salzburg",
+      "isCapital": false
+    },
+    {
+      "name": "Steyr",
+      "adminName": "Upper Austria",
       "isCapital": false
     },
     {
@@ -1227,7 +1227,7 @@
       "isCapital": false
     },
     {
-      "name": "Mahilyow",
+      "name": "Mahilioŭ",
       "adminName": "Mogilev",
       "isCapital": false
     },
@@ -1242,7 +1242,7 @@
       "isCapital": false
     },
     {
-      "name": "Vitebsk",
+      "name": "Viciebsk",
       "adminName": "Vitebsk",
       "isCapital": false
     }
@@ -4634,6 +4634,11 @@
       "isCapital": false
     },
     {
+      "name": "Öskemen",
+      "adminName": "East Kazakhstan",
+      "isCapital": false
+    },
+    {
       "name": "Pavlodar",
       "adminName": "Pavlodar Region",
       "isCapital": false
@@ -4646,11 +4651,6 @@
     {
       "name": "Taraz",
       "adminName": "Zhambyl",
-      "isCapital": false
-    },
-    {
-      "name": "Ust-Kamenogorsk",
-      "adminName": "East Kazakhstan",
       "isCapital": false
     }
   ],

@@ -1,15 +1,15 @@
 {
   "US": {
-    "total": 32698,
-    "active": 25079,
+    "total": 32726,
+    "active": 25068,
     "large": 95,
     "medium": 822,
-    "small": 15224,
-    "heliport": 8226,
-    "seaplane": 679,
+    "small": 15213,
+    "heliport": 8225,
+    "seaplane": 680,
     "balloonport": 33,
-    "closed": 7619,
-    "scheduled": 699,
+    "closed": 7658,
+    "scheduled": 698,
     "majorAirports": [
       {
         "name": "Albany International Airport",
@@ -39,7 +39,7 @@
         "type": "large_airport",
         "elevationFt": 542,
         "wikipedia": "https://en.wikipedia.org/wiki/Austin-Bergstrom_International_Airport",
-        "website": "http://www.ci.austin.tx.us/austinairport/"
+        "website": "https://www.flyaustin.com"
       },
       {
         "name": "Baltimore/Washington International Thurgood Marshall Airport",
@@ -152,16 +152,6 @@
         "website": "https://www.cvgairport.com/"
       },
       {
-        "name": "City of Colorado Springs Municipal Airport",
-        "iata": "COS",
-        "icao": "KCOS",
-        "municipality": "Colorado Springs",
-        "type": "large_airport",
-        "elevationFt": 6187,
-        "wikipedia": "https://en.wikipedia.org/wiki/Colorado_Springs_Airport",
-        "website": "https://flycos.coloradosprings.gov/"
-      },
-      {
         "name": "Cleveland Hopkins International Airport",
         "iata": "CLE",
         "icao": "KCLE",
@@ -170,6 +160,16 @@
         "elevationFt": 791,
         "wikipedia": "https://en.wikipedia.org/wiki/Cleveland_Hopkins_International_Airport",
         "website": "http://www.clevelandairport.com/"
+      },
+      {
+        "name": "Colorado Springs Airport",
+        "iata": "COS",
+        "icao": "KCOS",
+        "municipality": "Colorado Springs",
+        "type": "large_airport",
+        "elevationFt": 6187,
+        "wikipedia": "https://en.wikipedia.org/wiki/Colorado_Springs_Airport",
+        "website": "https://flycos.coloradosprings.gov/"
       },
       {
         "name": "Dallas Fort Worth International Airport",
@@ -2653,7 +2653,7 @@
     }
   },
   "CN": {
-    "total": 787,
+    "total": 789,
     "active": 719,
     "large": 69,
     "medium": 265,
@@ -2661,8 +2661,8 @@
     "heliport": 133,
     "seaplane": 3,
     "balloonport": 2,
-    "closed": 68,
-    "scheduled": 265,
+    "closed": 70,
+    "scheduled": 266,
     "majorAirports": [
       {
         "name": "Baotou Donghe International Airport",
@@ -2850,14 +2850,13 @@
         "website": "https://hfairport.com"
       },
       {
-        "name": "Hohhot Baita International Airport",
+        "name": "Hohhot Shengle International Airport",
         "iata": "HET",
         "icao": "ZBHH",
         "municipality": "Hohhot",
         "type": "large_airport",
-        "elevationFt": 3556,
-        "wikipedia": "https://en.wikipedia.org/wiki/Hohhot_Baita_International_Airport",
-        "website": "http://www.hhhtbtjc.com/"
+        "elevationFt": 3407,
+        "wikipedia": "https://en.wikipedia.org/wiki/Hohhot_Shengle_International_Airport"
       },
       {
         "name": "Huai'an Lianshui Airport",
@@ -3333,14 +3332,6 @@
         "wikipedia": "https://en.wikipedia.org/wiki/Bengbu_Tenghu_Airport"
       },
       {
-        "name": "Chengdu Huaizhou Airport",
-        "iata": "HZU",
-        "municipality": "Chengdu (Jintang)",
-        "type": "medium_airport",
-        "elevationFt": 1453,
-        "wikipedia": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD%E6%B7%AE%E5%B7%9E%E6%9C%BA%E5%9C%BA"
-      },
-      {
         "name": "Hainanzhou Gonghe Airport",
         "iata": "HNG",
         "icao": "ZLHN",
@@ -3759,7 +3750,7 @@
     "seaplane": 4,
     "balloonport": 0,
     "closed": 112,
-    "scheduled": 158,
+    "scheduled": 159,
     "majorAirports": [
       {
         "name": "Adelaide International Airport",
@@ -4650,7 +4641,7 @@
     "seaplane": 0,
     "balloonport": 0,
     "closed": 11,
-    "scheduled": 14,
+    "scheduled": 13,
     "majorAirports": [
       {
         "name": "Dr. Antonio Agostinho Neto International Airport",
@@ -5210,14 +5201,14 @@
   },
   "ID": {
     "total": 731,
-    "active": 686,
+    "active": 685,
     "large": 19,
-    "medium": 64,
+    "medium": 63,
     "small": 541,
     "heliport": 62,
     "seaplane": 0,
     "balloonport": 0,
-    "closed": 45,
+    "closed": 46,
     "scheduled": 154,
     "majorAirports": [
       {
@@ -5870,15 +5861,15 @@
     }
   },
   "GB": {
-    "total": 1612,
-    "active": 1227,
+    "total": 1615,
+    "active": 1226,
     "large": 17,
     "medium": 71,
-    "small": 965,
-    "heliport": 167,
+    "small": 962,
+    "heliport": 169,
     "seaplane": 5,
     "balloonport": 2,
-    "closed": 385,
+    "closed": 389,
     "scheduled": 57,
     "majorAirports": [
       {
@@ -6588,7 +6579,7 @@
         "type": "large_airport",
         "elevationFt": 16,
         "wikipedia": "https://en.wikipedia.org/wiki/Acapulco_International_Airport",
-        "website": "https://www.oma.aero/es/pasajeros/acapulco/"
+        "website": "https://aeropuertoacapulco.oma.aero"
       },
       {
         "name": "General Rafael Buelna International Airport",
@@ -7381,15 +7372,15 @@
     }
   },
   "BO": {
-    "total": 206,
-    "active": 205,
+    "total": 223,
+    "active": 220,
     "large": 6,
     "medium": 14,
-    "small": 182,
-    "heliport": 3,
+    "small": 195,
+    "heliport": 5,
     "seaplane": 0,
     "balloonport": 0,
-    "closed": 1,
+    "closed": 3,
     "scheduled": 16,
     "majorAirports": [
       {
@@ -7604,15 +7595,15 @@
     }
   },
   "BR": {
-    "total": 8120,
-    "active": 7792,
+    "total": 8144,
+    "active": 7813,
     "large": 28,
     "medium": 110,
-    "small": 5600,
-    "heliport": 2054,
+    "small": 5615,
+    "heliport": 2060,
     "seaplane": 0,
     "balloonport": 0,
-    "closed": 328,
+    "closed": 331,
     "scheduled": 138,
     "majorAirports": [
       {
@@ -7931,7 +7922,7 @@
         "type": "medium_airport",
         "elevationFt": 2334,
         "wikipedia": "https://en.wikipedia.org/wiki/Araraquara_Airport",
-        "website": "http://www.daesp.sp.gov.br/aeroporto-estadual-de-araraquara-bartolomeu-de-gusmao/"
+        "website": "https://redevoa.com.br/nossos-aeroportos/aeroporto-bartolomeu-de-gusmao-araraquara-sp/"
       },
       {
         "name": "Bacacheri Airport",
@@ -8031,14 +8022,14 @@
   },
   "BS": {
     "total": 78,
-    "active": 66,
+    "active": 65,
     "large": 3,
     "medium": 25,
-    "small": 26,
+    "small": 25,
     "heliport": 9,
     "seaplane": 3,
     "balloonport": 0,
-    "closed": 12,
+    "closed": 13,
     "scheduled": 23,
     "majorAirports": [
       {
@@ -10120,11 +10111,11 @@
     }
   },
   "CL": {
-    "total": 544,
-    "active": 522,
+    "total": 545,
+    "active": 523,
     "large": 8,
     "medium": 25,
-    "small": 347,
+    "small": 348,
     "heliport": 142,
     "seaplane": 0,
     "balloonport": 0,
@@ -10139,7 +10130,7 @@
         "type": "large_airport",
         "elevationFt": 455,
         "wikipedia": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Sabella_G%C3%A1lvez_International_Airport",
-        "website": "https://aeropuertoantofagasta.cl"
+        "website": "https://aeropuertoandressabella.cl/?lang=en"
       },
       {
         "name": "Carriel Sur International Airport",
@@ -10601,7 +10592,7 @@
     }
   },
   "CU": {
-    "total": 156,
+    "total": 157,
     "active": 124,
     "large": 6,
     "medium": 19,
@@ -10609,7 +10600,7 @@
     "heliport": 4,
     "seaplane": 0,
     "balloonport": 0,
-    "closed": 32,
+    "closed": 33,
     "scheduled": 15,
     "majorAirports": [
       {
@@ -10933,8 +10924,8 @@
   "CZ": {
     "total": 406,
     "active": 379,
-    "large": 5,
-    "medium": 9,
+    "large": 4,
+    "medium": 10,
     "small": 251,
     "heliport": 114,
     "seaplane": 0,
@@ -10951,16 +10942,6 @@
         "elevationFt": 1417,
         "wikipedia": "https://en.wikipedia.org/wiki/%C4%8Cesk%C3%A9_Bud%C4%9Bjovice_Airport",
         "website": "https://www.airport-cb.cz/"
-      },
-      {
-        "name": "Karlovy Vary Airport",
-        "iata": "KLV",
-        "icao": "LKKV",
-        "municipality": "Karlovy Vary",
-        "type": "large_airport",
-        "elevationFt": 1989,
-        "wikipedia": "https://en.wikipedia.org/wiki/Karlovy_Vary_Airport",
-        "website": "http://www.airport-k-vary.cz/indexEN.php"
       },
       {
         "name": "Leoš Janáček Airport Ostrava",
@@ -11001,6 +10982,16 @@
         "elevationFt": 778,
         "wikipedia": "https://en.wikipedia.org/wiki/Brno-Tu%C5%99any_Airport",
         "website": "http://www.airport-brno.cz/index.php?id=0&lang=en"
+      },
+      {
+        "name": "Karlovy Vary Airport",
+        "iata": "KLV",
+        "icao": "LKKV",
+        "municipality": "Karlovy Vary",
+        "type": "medium_airport",
+        "elevationFt": 1989,
+        "wikipedia": "https://en.wikipedia.org/wiki/Karlovy_Vary_Airport",
+        "website": "http://www.airport-k-vary.cz/indexEN.php"
       },
       {
         "name": "Kunovice Airport",
@@ -11124,11 +11115,11 @@
     }
   },
   "PA": {
-    "total": 91,
-    "active": 77,
+    "total": 90,
+    "active": 76,
     "large": 1,
-    "medium": 7,
-    "small": 68,
+    "medium": 8,
+    "small": 66,
     "heliport": 1,
     "seaplane": 0,
     "balloonport": 0,
@@ -11198,6 +11189,16 @@
         "type": "medium_airport",
         "elevationFt": 31,
         "wikipedia": "https://en.wikipedia.org/wiki/Albrook_%22Marcos_A._Gelabert%22_International_Airport"
+      },
+      {
+        "name": "Panamá Pacífico International Airport",
+        "iata": "BLB",
+        "icao": "MPPA",
+        "municipality": "Panamá City",
+        "type": "medium_airport",
+        "elevationFt": 52,
+        "wikipedia": "https://en.wikipedia.org/wiki/Panam%C3%A1_Pac%C3%ADfico_International_Airport",
+        "website": "http://www.panamapacifico.com/"
       },
       {
         "name": "Ruben Cantu Airport",
@@ -11871,12 +11872,12 @@
     }
   },
   "RU": {
-    "total": 1844,
-    "active": 1509,
+    "total": 1849,
+    "active": 1514,
     "large": 44,
     "medium": 211,
-    "small": 691,
-    "heliport": 559,
+    "small": 692,
+    "heliport": 563,
     "seaplane": 4,
     "balloonport": 0,
     "closed": 335,
@@ -13697,12 +13698,12 @@
     }
   },
   "FI": {
-    "total": 125,
-    "active": 114,
+    "total": 126,
+    "active": 115,
     "large": 10,
     "medium": 21,
     "small": 66,
-    "heliport": 17,
+    "heliport": 18,
     "seaplane": 0,
     "balloonport": 0,
     "closed": 11,
@@ -14661,7 +14662,7 @@
         "type": "medium_airport",
         "elevationFt": 43,
         "wikipedia": "https://en.wikipedia.org/wiki/And%C3%B8ya_Airport%2C_Andenes",
-        "website": "https://avinor.no/en/airport/andoya-airport/"
+        "website": "https://www.avinor.no/en/airport/andoya/"
       },
       {
         "name": "Bardufoss Airport",
@@ -14671,7 +14672,7 @@
         "type": "medium_airport",
         "elevationFt": 252,
         "wikipedia": "https://en.wikipedia.org/wiki/Bardufoss_Airport",
-        "website": "https://avinor.no/en/airport/bardufoss-airport/"
+        "website": "https://www.avinor.no/en/airport/bardufoss/"
       },
       {
         "name": "Båtsfjord Airport",
@@ -14746,12 +14747,12 @@
     }
   },
   "PL": {
-    "total": 402,
-    "active": 349,
+    "total": 403,
+    "active": 350,
     "large": 11,
     "medium": 16,
     "small": 301,
-    "heliport": 20,
+    "heliport": 21,
     "seaplane": 1,
     "balloonport": 0,
     "closed": 53,
@@ -19798,12 +19799,12 @@
     }
   },
   "IN": {
-    "total": 660,
-    "active": 629,
+    "total": 661,
+    "active": 630,
     "large": 43,
     "medium": 98,
     "small": 178,
-    "heliport": 309,
+    "heliport": 310,
     "seaplane": 1,
     "balloonport": 0,
     "closed": 31,
@@ -20340,11 +20341,11 @@
     }
   },
   "UG": {
-    "total": 42,
-    "active": 40,
+    "total": 43,
+    "active": 41,
     "large": 1,
     "medium": 4,
-    "small": 35,
+    "small": 36,
     "heliport": 0,
     "seaplane": 0,
     "balloonport": 0,
@@ -22159,14 +22160,14 @@
     "scheduled": 21,
     "majorAirports": [
       {
-        "name": "Cheongju International Airport/Cheongju Air Base (K-59/G-513)",
+        "name": "Cheongju International Airport",
         "iata": "CJJ",
         "icao": "RKTU",
         "municipality": "Cheongju",
         "type": "large_airport",
         "elevationFt": 191,
-        "wikipedia": "https://en.wikipedia.org/wiki/Cheongju_Airport",
-        "website": "http://cheongju.airport.co.kr/doc/cheongju_eng/"
+        "wikipedia": "https://en.wikipedia.org/wiki/Cheongju_International_Airport",
+        "website": "https://www.airport.co.kr/cheongjueng/index.do"
       },
       {
         "name": "Daegu International Airport",
@@ -23154,12 +23155,12 @@
     }
   },
   "TR": {
-    "total": 444,
-    "active": 393,
+    "total": 445,
+    "active": 394,
     "large": 16,
     "medium": 52,
     "small": 53,
-    "heliport": 270,
+    "heliport": 271,
     "seaplane": 1,
     "balloonport": 1,
     "closed": 51,
@@ -24547,12 +24548,12 @@
     }
   },
   "PF": {
-    "total": 59,
-    "active": 56,
+    "total": 62,
+    "active": 59,
     "large": 1,
     "medium": 25,
     "small": 28,
-    "heliport": 2,
+    "heliport": 5,
     "seaplane": 0,
     "balloonport": 0,
     "closed": 3,
@@ -24590,7 +24591,7 @@
         "iata": "FAV",
         "icao": "NTGF",
         "type": "medium_airport",
-        "elevationFt": 13,
+        "elevationFt": 15,
         "wikipedia": "https://en.wikipedia.org/wiki/Fakarava_Airport"
       },
       {
@@ -25249,24 +25250,15 @@
   "QA": {
     "total": 23,
     "active": 21,
-    "large": 2,
-    "medium": 1,
+    "large": 1,
+    "medium": 2,
     "small": 4,
     "heliport": 14,
     "seaplane": 0,
     "balloonport": 0,
     "closed": 2,
-    "scheduled": 2,
+    "scheduled": 1,
     "majorAirports": [
-      {
-        "name": "Doha International Airport",
-        "iata": "DIA",
-        "icao": "OTBD",
-        "municipality": "Doha",
-        "type": "large_airport",
-        "elevationFt": 35,
-        "wikipedia": "https://en.wikipedia.org/wiki/Doha_International_Airport"
-      },
       {
         "name": "Hamad International Airport",
         "iata": "DOH",
@@ -25285,6 +25277,15 @@
         "type": "medium_airport",
         "elevationFt": 130,
         "wikipedia": "https://en.wikipedia.org/wiki/Al_Udeid_Air_Base"
+      },
+      {
+        "name": "Doha International Airport",
+        "iata": "DIA",
+        "icao": "OTBD",
+        "municipality": "Doha",
+        "type": "medium_airport",
+        "elevationFt": 35,
+        "wikipedia": "https://en.wikipedia.org/wiki/Doha_International_Airport"
       }
     ],
     "highestAirport": {
