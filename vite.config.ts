@@ -21,7 +21,12 @@ export default defineConfig({
           vendor: ['react', 'react-dom', 'react-router-dom'],
           mui: ['@mui/material', '@mui/icons-material', '@emotion/react', '@emotion/styled'],
           query: ['@tanstack/react-query'],
-          data: ['src/data/nptData.ts', 'src/data/taxData.ts', 'src/data/sovereigntyData.ts'],
+          data: [
+            'src/data/nptData.ts',
+            'src/data/taxData.ts',
+            'src/data/sovereigntyData.ts',
+            'src/data/poshNeighborhoods.json',
+          ],
         },
       },
     },

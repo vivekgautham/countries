@@ -287,6 +287,12 @@ export interface CityInfo {
   rank?: number;
 }
 
+export interface PoshNeighborhoodInfo {
+  name: string;
+  city: string;
+  highlight?: string;
+}
+
 export type AqiCategory =
   | "Good"
   | "Moderate"
@@ -334,6 +340,7 @@ export interface UnifiedCountry {
   coatOfArms?: string;
   airports?: AirportStats;
   cities?: CityInfo[];
+  poshNeighborhoods?: PoshNeighborhoodInfo[];
   npt?: NptInfo;
   sovereignty?: SovereignInfo;
   autonomousRegions?: AutonomousRegionInfo[];

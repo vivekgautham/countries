@@ -87,6 +87,7 @@ import {
 import { formatPm25, getAqiBadgeConfig } from "../utils/airQualityUtils";
 import { SectorPieChart } from "../components/economy/SectorPieChart";
 import { LargestCitiesSection } from "../components/cities/LargestCitiesSection";
+import { PoshNeighborhoodsSection } from "../components/neighborhoods/PoshNeighborhoodsSection";
 import { useDocumentTitle } from "../utils/useDocumentTitle";
 
 export default function CountryDetailPage() {
@@ -3535,6 +3536,11 @@ export default function CountryDetailPage() {
           {/* Largest Cities & Urban Centers */}
           <Grid size={{ xs: 12 }}>
             <LargestCitiesSection country={country} />
+          </Grid>
+
+          {/* Top Posh Neighborhoods */}
+          <Grid size={{ xs: 12 }}>
+            <PoshNeighborhoodsSection country={country} />
           </Grid>
 
           {/* Aviation & Airports */}

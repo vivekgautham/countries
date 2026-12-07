@@ -2,11 +2,13 @@ import { useQuery } from "@tanstack/react-query";
 import axios from "axios";
 import airportsDataRaw from "../data/airports.json";
 import citiesDataRaw from "../data/cities.json";
+import poshNeighborhoodsDataRaw from "../data/poshNeighborhoods.json";
 import rawCountriesData from "../data/countries.json";
 import {
   AirportStats,
   CityInfo,
   CountryDetail,
+  PoshNeighborhoodInfo,
   UnifiedCountry,
 } from "../types/country";
 import { getNptInfo } from "../utils/nptUtils";
@@ -23,6 +25,10 @@ import { getAirQuality } from "../utils/airQualityUtils";
 
 const airportsData = airportsDataRaw as Record<string, AirportStats>;
 const citiesData = citiesDataRaw as Record<string, CityInfo[]>;
+const poshNeighborhoodsData = poshNeighborhoodsDataRaw as Record<
+  string,
+  PoshNeighborhoodInfo[]
+>;
 
 const COUNTRIES_DATA_URL =
   "https://raw.githubusercontent.com/mledoze/countries/master/dist/countries.json";
@@ -100,6 +106,7 @@ export function transformCountryDetails(
       coatOfArms: item.coatOfArms?.png || item.coatOfArms?.svg,
       airports: airportsData[code],
       cities: citiesData[code] || [],
+      poshNeighborhoods: poshNeighborhoodsData[code] || [],
       npt: getNptInfo(code),
       sovereignty: getSovereigntyInfo(code),
       tax: getTaxInfo(code),
@@ -135,6 +142,7 @@ function getFallbackCountries(): UnifiedCountry[] {
       coastline,
       airports: airportsData[code],
       cities: citiesData[code] || [],
+      poshNeighborhoods: poshNeighborhoodsData[code] || [],
       npt: getNptInfo(c.code),
       sovereignty: getSovereigntyInfo(c.code),
       tax: getTaxInfo(c.code),

@@ -411,6 +411,12 @@ export default function CountryComparePage() {
                             city.adminName.toLowerCase().includes(query)),
                       ) ??
                         false) ||
+                      (opt.poshNeighborhoods?.some(
+                        (n) =>
+                          n.name.toLowerCase().includes(query) ||
+                          n.city.toLowerCase().includes(query),
+                      ) ??
+                        false) ||
                       (opt.npt?.statusLabel &&
                         opt.npt.statusLabel.toLowerCase().includes(query)) ||
                       (query === "npt" && Boolean(opt.npt)),
@@ -1235,6 +1241,49 @@ export default function CountryComparePage() {
                           sx={{ color: "text.secondary", fontStyle: "italic" }}
                         >
                           +{cities.length - 5} more
+                        </Typography>
+                      )}
+                    </Stack>
+                  );
+                },
+              },
+              {
+                label: "Top Posh Neighborhoods",
+                render: (c) => {
+                  const neighborhoods = c.poshNeighborhoods || [];
+                  if (neighborhoods.length === 0) {
+                    return (
+                      <Typography
+                        variant="body2"
+                        sx={{ color: "text.secondary", fontStyle: "italic" }}
+                      >
+                        None recorded
+                      </Typography>
+                    );
+                  }
+                  return (
+                    <Stack spacing={0.6}>
+                      {neighborhoods.slice(0, 5).map((n, idx) => (
+                        <Typography
+                          key={`${n.name}-${n.city}`}
+                          variant="body2"
+                          sx={{
+                            fontWeight: idx === 0 ? 700 : 500,
+                            color: idx === 0 ? "#fcd34d" : "text.primary",
+                            fontSize: "0.85rem",
+                          }}
+                        >
+                          {idx === 0 ? "💎 " : `#${idx + 1} `}
+                          {n.name}
+                          {n.city ? ` (${n.city})` : ""}
+                        </Typography>
+                      ))}
+                      {neighborhoods.length > 5 && (
+                        <Typography
+                          variant="caption"
+                          sx={{ color: "text.secondary", fontStyle: "italic" }}
+                        >
+                          +{neighborhoods.length - 5} more
                         </Typography>
                       )}
                     </Stack>

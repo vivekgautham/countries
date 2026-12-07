@@ -167,6 +167,12 @@ export default function CountryListPage() {
                   city.adminName.toLowerCase().includes(query)),
             ) ??
               false) ||
+            (c.poshNeighborhoods?.some(
+              (n) =>
+                n.name.toLowerCase().includes(query) ||
+                n.city.toLowerCase().includes(query),
+            ) ??
+              false) ||
             (c.airports?.majorAirports?.some(
               (a) =>
                 (a.iata && a.iata.toLowerCase().includes(query)) ||
