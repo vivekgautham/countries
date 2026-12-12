@@ -22,6 +22,7 @@ import { getGdpInfo } from "../utils/gdpUtils";
 import { getCoastline } from "../data/coastlineData";
 import { getCreditRatings } from "../utils/creditRatingUtils";
 import { getAirQuality } from "../utils/airQualityUtils";
+import { getEconomicSystem } from "../utils/economicSystemUtils";
 
 const airportsData = airportsDataRaw as Record<string, AirportStats>;
 const citiesData = citiesDataRaw as Record<string, CityInfo[]>;
@@ -114,6 +115,7 @@ export function transformCountryDetails(
       gdp,
       creditRatings: getCreditRatings(code),
       airQuality: getAirQuality(code),
+      economicSystem: getEconomicSystem(code),
     };
   });
 
@@ -150,6 +152,7 @@ function getFallbackCountries(): UnifiedCountry[] {
       gdp,
       creditRatings: getCreditRatings(code),
       airQuality: getAirQuality(code),
+      economicSystem: getEconomicSystem(code),
     };
   });
 

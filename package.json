@@ -1,7 +1,7 @@
 {
   "name": "countries",
   "private": true,
-  "version": "0.0.81",
+  "version": "0.0.83",
   "homepage": "https://vivekgautham.github.io/countries",
   "type": "module",
   "scripts": {
@@ -14,6 +14,7 @@
     "update:air-quality": "node scripts/update-air-quality.js",
     "update:airports": "node scripts/update-airports.js",
     "update:cities": "node scripts/update-cities.js",
+    "update:economic-system": "node scripts/update-economic-system.js",
     "update:gdp": "node scripts/update-gdp.js",
     "update:ratings": "node scripts/update-ratings.js",
     "preview": "vite preview",

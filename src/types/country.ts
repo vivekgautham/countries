@@ -319,6 +319,29 @@ export interface AirQualityInfo {
   source: string;
 }
 
+export interface EconomicSystemMetrics {
+  heritageScore?: number; // 2026 Heritage Index of Economic Freedom (0-100)
+  heritagePropertyRights?: number; // 2026 Heritage Property Rights (0-100)
+  fraserScore?: number; // Fraser Institute EFW via QoG Jan 2026 (0-10)
+  govExpenditurePctGdp?: number; // IMF General Gov. Expenditure (% of GDP)
+  govExpenditureYear?: number;
+  taxRevenuePctGdp?: number; // ICTD/UNU-WIDER Tax & Social Contributions (% of GDP)
+  publicHealthSharePct?: number; // World Bank Public Share of Health Spending (%)
+  vdemEgalitarian?: number; // V-Dem Egalitarian Component (0-1)
+  isCommunistRegime?: boolean; // Bjørnskov-Rode (QoG) / CIA Factbook regime flag
+  isMarxistLeninist?: boolean; // Formal single-party Marxist-Leninist state
+}
+
+export interface EconomicSystemInfo {
+  capitalism: number; // Independent 0-100 score
+  socialism: number; // Independent 0-100 score
+  communism: number; // Independent 0-100 score
+  classification: string; // e.g. "Social Market Capitalism", "Free-Market Capitalism"
+  dataYear: number;
+  metrics: EconomicSystemMetrics;
+  sources: string[];
+}
+
 export interface UnifiedCountry {
   code: string; // ISO 2-letter (e.g. US)
   code3?: string; // ISO 3-letter (e.g. USA)
@@ -349,4 +372,5 @@ export interface UnifiedCountry {
   gdp?: GdpInfo;
   creditRatings?: SovereignCreditRatings;
   airQuality?: AirQualityInfo;
+  economicSystem?: EconomicSystemInfo;
 }

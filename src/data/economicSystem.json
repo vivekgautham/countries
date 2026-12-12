@@ -1,0 +1,4306 @@
+{
+  "AE": {
+    "capitalism": 71,
+    "socialism": 34,
+    "communism": 6,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 71.9,
+      "heritagePropertyRights": 62.9,
+      "fraserScore": 7.39,
+      "govExpenditurePctGdp": 21.8,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 20,
+      "publicHealthSharePct": 59,
+      "vdemEgalitarian": 0.46
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "AF": {
+    "capitalism": 19,
+    "socialism": 9,
+    "communism": 22,
+    "classification": "State-Dominated Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritagePropertyRights": 3.6,
+      "govExpenditurePctGdp": 20.9,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 6.8,
+      "publicHealthSharePct": 1,
+      "vdemEgalitarian": 0.06
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "AL": {
+    "capitalism": 71,
+    "socialism": 45,
+    "communism": 7,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 68,
+      "heritagePropertyRights": 57.6,
+      "fraserScore": 7.48,
+      "govExpenditurePctGdp": 30.3,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 24.8,
+      "publicHealthSharePct": 45,
+      "vdemEgalitarian": 0.71
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "AM": {
+    "capitalism": 71,
+    "socialism": 39,
+    "communism": 6,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 67.1,
+      "heritagePropertyRights": 48.6,
+      "fraserScore": 7.49,
+      "govExpenditurePctGdp": 29.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 22.3,
+      "publicHealthSharePct": 17,
+      "vdemEgalitarian": 0.85
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "AO": {
+    "capitalism": 48,
+    "socialism": 26,
+    "communism": 11,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 54.4,
+      "heritagePropertyRights": 36.9,
+      "fraserScore": 4.79,
+      "govExpenditurePctGdp": 19,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 19.2,
+      "publicHealthSharePct": 52,
+      "vdemEgalitarian": 0.27
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "AR": {
+    "capitalism": 53,
+    "socialism": 53,
+    "communism": 7,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 57.4,
+      "heritagePropertyRights": 41.2,
+      "fraserScore": 4.55,
+      "govExpenditurePctGdp": 31.1,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 29.6,
+      "publicHealthSharePct": 58,
+      "vdemEgalitarian": 0.76
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "AT": {
+    "capitalism": 75,
+    "socialism": 89,
+    "communism": 4,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 69.8,
+      "heritagePropertyRights": 95.7,
+      "fraserScore": 7.62,
+      "govExpenditurePctGdp": 55.1,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 43.2,
+      "publicHealthSharePct": 77,
+      "vdemEgalitarian": 0.88
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "AU": {
+    "capitalism": 82,
+    "socialism": 66,
+    "communism": 3,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 80.1,
+      "heritagePropertyRights": 88.2,
+      "fraserScore": 7.98,
+      "govExpenditurePctGdp": 39.6,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 30.4,
+      "publicHealthSharePct": 74,
+      "vdemEgalitarian": 0.84
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "AZ": {
+    "capitalism": 63,
+    "socialism": 34,
+    "communism": 6,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 64.3,
+      "heritagePropertyRights": 53.3,
+      "fraserScore": 5.8,
+      "govExpenditurePctGdp": 34.6,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 18.5,
+      "publicHealthSharePct": 30,
+      "vdemEgalitarian": 0.31
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "BA": {
+    "capitalism": 62,
+    "socialism": 68,
+    "communism": 7,
+    "classification": "Social Welfare Mixed Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 63.1,
+      "heritagePropertyRights": 46.9,
+      "fraserScore": 6.22,
+      "govExpenditurePctGdp": 44.1,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 35.9,
+      "publicHealthSharePct": 66,
+      "vdemEgalitarian": 0.64
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "BB": {
+    "capitalism": 67,
+    "socialism": 46,
+    "communism": 6,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 70.4,
+      "heritagePropertyRights": 76.4,
+      "fraserScore": 6.81,
+      "govExpenditurePctGdp": 27.1,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 26.6,
+      "publicHealthSharePct": 45,
+      "vdemEgalitarian": 0.84
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "BD": {
+    "capitalism": 54,
+    "socialism": 5,
+    "communism": 10,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 54.8,
+      "heritagePropertyRights": 32.1,
+      "fraserScore": 5.85,
+      "govExpenditurePctGdp": 11.1,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 7.8,
+      "publicHealthSharePct": 6,
+      "vdemEgalitarian": 0.23
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "BE": {
+    "capitalism": 76,
+    "socialism": 88,
+    "communism": 3,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 69.2,
+      "heritagePropertyRights": 91.1,
+      "fraserScore": 7.42,
+      "govExpenditurePctGdp": 54.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 42.4,
+      "publicHealthSharePct": 75,
+      "vdemEgalitarian": 0.93
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "BF": {
+    "capitalism": 52,
+    "socialism": 33,
+    "communism": 11,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 49.1,
+      "heritagePropertyRights": 17.6,
+      "fraserScore": 5.9,
+      "govExpenditurePctGdp": 25.1,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 17.6,
+      "publicHealthSharePct": 40,
+      "vdemEgalitarian": 0.61
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "BG": {
+    "capitalism": 70,
+    "socialism": 62,
+    "communism": 6,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 68.9,
+      "heritagePropertyRights": 75.8,
+      "fraserScore": 7.16,
+      "govExpenditurePctGdp": 38.9,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 30.9,
+      "publicHealthSharePct": 63,
+      "vdemEgalitarian": 0.78
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "BH": {
+    "capitalism": 75,
+    "socialism": 30,
+    "communism": 4,
+    "classification": "Free-Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 65.7,
+      "heritagePropertyRights": 60.9,
+      "fraserScore": 7.51,
+      "govExpenditurePctGdp": 28.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 2.8,
+      "publicHealthSharePct": 65,
+      "vdemEgalitarian": 0.39
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "BI": {
+    "capitalism": 45,
+    "socialism": 19,
+    "communism": 12,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 40.2,
+      "heritagePropertyRights": 27.2,
+      "fraserScore": 5.22,
+      "govExpenditurePctGdp": 19.7,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 16.1,
+      "publicHealthSharePct": 19,
+      "vdemEgalitarian": 0.33
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "BJ": {
+    "capitalism": 58,
+    "socialism": 27,
+    "communism": 9,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 60,
+      "heritagePropertyRights": 46.4,
+      "fraserScore": 6.26,
+      "govExpenditurePctGdp": 18.6,
+      "govExpenditureYear": 2025,
+      "publicHealthSharePct": 19,
+      "vdemEgalitarian": 0.74
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "BN": {
+    "capitalism": 69,
+    "socialism": 45,
+    "communism": 6,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 67.5,
+      "heritagePropertyRights": 66.1,
+      "fraserScore": 6.99,
+      "govExpenditurePctGdp": 32.9,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 10.4,
+      "publicHealthSharePct": 92
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "Bjørnskov-Rode Regime Data (QoG 2026)"
+    ]
+  },
+  "BO": {
+    "capitalism": 49,
+    "socialism": 47,
+    "communism": 12,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 42.4,
+      "heritagePropertyRights": 20.2,
+      "fraserScore": 6.11,
+      "govExpenditurePctGdp": 28.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 22.6,
+      "publicHealthSharePct": 70,
+      "vdemEgalitarian": 0.61
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "BR": {
+    "capitalism": 58,
+    "socialism": 60,
+    "communism": 9,
+    "classification": "Social Welfare Mixed Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 52.4,
+      "heritagePropertyRights": 49.2,
+      "fraserScore": 6.56,
+      "govExpenditurePctGdp": 46.9,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 32.7,
+      "publicHealthSharePct": 45,
+      "vdemEgalitarian": 0.5
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "BS": {
+    "capitalism": 64,
+    "socialism": 27,
+    "communism": 7,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 65.1,
+      "heritagePropertyRights": 62.7,
+      "fraserScore": 6.65,
+      "govExpenditurePctGdp": 20.9,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 16.4,
+      "publicHealthSharePct": 56
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "Bjørnskov-Rode Regime Data (QoG 2026)"
+    ]
+  },
+  "BT": {
+    "capitalism": 56,
+    "socialism": 40,
+    "communism": 10,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 57.5,
+      "heritagePropertyRights": 69.2,
+      "fraserScore": 6.24,
+      "govExpenditurePctGdp": 30.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 12.3,
+      "publicHealthSharePct": 49,
+      "vdemEgalitarian": 0.83
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "BW": {
+    "capitalism": 66,
+    "socialism": 49,
+    "communism": 7,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 67.7,
+      "heritagePropertyRights": 71.7,
+      "fraserScore": 6.67,
+      "govExpenditurePctGdp": 31.6,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 19.7,
+      "publicHealthSharePct": 75,
+      "vdemEgalitarian": 0.63
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "BY": {
+    "capitalism": 50,
+    "socialism": 66,
+    "communism": 61,
+    "classification": "State-Controlled Socialist Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 49.1,
+      "heritagePropertyRights": 20,
+      "fraserScore": 5.98,
+      "govExpenditurePctGdp": 41.3,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 32.6,
+      "publicHealthSharePct": 68,
+      "vdemEgalitarian": 0.76,
+      "isCommunistRegime": true
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "BZ": {
+    "capitalism": 59,
+    "socialism": 38,
+    "communism": 8,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 64.7,
+      "heritagePropertyRights": 46.3,
+      "fraserScore": 6,
+      "govExpenditurePctGdp": 25.9,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 20.9,
+      "publicHealthSharePct": 62
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "Bjørnskov-Rode Regime Data (QoG 2026)"
+    ]
+  },
+  "CA": {
+    "capitalism": 78,
+    "socialism": 69,
+    "communism": 4,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 75.6,
+      "heritagePropertyRights": 85.9,
+      "fraserScore": 7.99,
+      "govExpenditurePctGdp": 44,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 33.8,
+      "publicHealthSharePct": 71,
+      "vdemEgalitarian": 0.72
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "CD": {
+    "capitalism": 43,
+    "socialism": 14,
+    "communism": 14,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 47,
+      "heritagePropertyRights": 15.4,
+      "fraserScore": 5.02,
+      "govExpenditurePctGdp": 16.9,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 11.5,
+      "publicHealthSharePct": 18,
+      "vdemEgalitarian": 0.37
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "CF": {
+    "capitalism": 41,
+    "socialism": 9,
+    "communism": 13,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 43.1,
+      "heritagePropertyRights": 5.6,
+      "fraserScore": 4.92,
+      "govExpenditurePctGdp": 14.5,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 7.2,
+      "publicHealthSharePct": 16,
+      "vdemEgalitarian": 0.35
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "CG": {
+    "capitalism": 44,
+    "socialism": 20,
+    "communism": 12,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 48.6,
+      "heritagePropertyRights": 28.7,
+      "fraserScore": 4.89,
+      "govExpenditurePctGdp": 24,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 7.8,
+      "publicHealthSharePct": 37,
+      "vdemEgalitarian": 0.36
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "CH": {
+    "capitalism": 85,
+    "socialism": 49,
+    "communism": 2,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 83.7,
+      "heritagePropertyRights": 94.4,
+      "fraserScore": 8.43,
+      "govExpenditurePctGdp": 31.8,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 26.6,
+      "publicHealthSharePct": 35,
+      "vdemEgalitarian": 0.93
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "CI": {
+    "capitalism": 58,
+    "socialism": 23,
+    "communism": 8,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 58.1,
+      "heritagePropertyRights": 43.9,
+      "fraserScore": 5.89,
+      "govExpenditurePctGdp": 20,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 12.8,
+      "publicHealthSharePct": 37,
+      "vdemEgalitarian": 0.53
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "CL": {
+    "capitalism": 73,
+    "socialism": 41,
+    "communism": 5,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 74.3,
+      "heritagePropertyRights": 69.7,
+      "fraserScore": 7.45,
+      "govExpenditurePctGdp": 26.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 22.3,
+      "publicHealthSharePct": 50,
+      "vdemEgalitarian": 0.69
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "CM": {
+    "capitalism": 51,
+    "socialism": 17,
+    "communism": 11,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 52,
+      "heritagePropertyRights": 28.1,
+      "fraserScore": 5.61,
+      "govExpenditurePctGdp": 16.7,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 13,
+      "publicHealthSharePct": 15,
+      "vdemEgalitarian": 0.49
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "CN": {
+    "capitalism": 53,
+    "socialism": 40,
+    "communism": 81,
+    "classification": "Market-Socialist Communist State",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 48.3,
+      "heritagePropertyRights": 40.9,
+      "fraserScore": 6.14,
+      "govExpenditurePctGdp": 32.9,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 21.2,
+      "publicHealthSharePct": 55,
+      "vdemEgalitarian": 0.3,
+      "isCommunistRegime": true,
+      "isMarxistLeninist": true
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "CO": {
+    "capitalism": 63,
+    "socialism": 49,
+    "communism": 7,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 59.8,
+      "heritagePropertyRights": 43.1,
+      "fraserScore": 6.54,
+      "govExpenditurePctGdp": 33.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 22.1,
+      "publicHealthSharePct": 70,
+      "vdemEgalitarian": 0.54
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "CR": {
+    "capitalism": 70,
+    "socialism": 44,
+    "communism": 7,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 69.1,
+      "heritagePropertyRights": 66,
+      "fraserScore": 7.6,
+      "govExpenditurePctGdp": 17.8,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 25.2,
+      "publicHealthSharePct": 69,
+      "vdemEgalitarian": 0.89
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "CU": {
+    "capitalism": 30,
+    "socialism": 75,
+    "communism": 89,
+    "classification": "Socialist Command State",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 25.2,
+      "heritagePropertyRights": 27.7,
+      "taxRevenuePctGdp": 17.7,
+      "publicHealthSharePct": 89,
+      "vdemEgalitarian": 0.76,
+      "isCommunistRegime": true,
+      "isMarxistLeninist": true
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "CV": {
+    "capitalism": 71,
+    "socialism": 44,
+    "communism": 6,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 71.4,
+      "heritagePropertyRights": 72.7,
+      "fraserScore": 7.37,
+      "govExpenditurePctGdp": 27.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 18.3,
+      "publicHealthSharePct": 64,
+      "vdemEgalitarian": 0.74
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "CY": {
+    "capitalism": 75,
+    "socialism": 67,
+    "communism": 5,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 74.1,
+      "heritagePropertyRights": 85.1,
+      "fraserScore": 7.53,
+      "govExpenditurePctGdp": 40.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 28.2,
+      "publicHealthSharePct": 80,
+      "vdemEgalitarian": 0.87
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "CZ": {
+    "capitalism": 76,
+    "socialism": 75,
+    "communism": 4,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 73.2,
+      "heritagePropertyRights": 89.8,
+      "fraserScore": 7.65,
+      "govExpenditurePctGdp": 43.1,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 33.2,
+      "publicHealthSharePct": 85,
+      "vdemEgalitarian": 0.91
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "DE": {
+    "capitalism": 76,
+    "socialism": 84,
+    "communism": 4,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 71.7,
+      "heritagePropertyRights": 95.5,
+      "fraserScore": 7.8,
+      "govExpenditurePctGdp": 50.1,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 38.9,
+      "publicHealthSharePct": 80,
+      "vdemEgalitarian": 0.94
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "DJ": {
+    "capitalism": 56,
+    "socialism": 23,
+    "communism": 10,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 56.3,
+      "heritagePropertyRights": 30.4,
+      "fraserScore": 6.23,
+      "govExpenditurePctGdp": 20,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 11.3,
+      "publicHealthSharePct": 41,
+      "vdemEgalitarian": 0.53
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "DK": {
+    "capitalism": 83,
+    "socialism": 85,
+    "communism": 2,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 79,
+      "heritagePropertyRights": 99.9,
+      "fraserScore": 8.02,
+      "govExpenditurePctGdp": 47.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 41.9,
+      "publicHealthSharePct": 84,
+      "vdemEgalitarian": 0.97
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "DM": {
+    "capitalism": 57,
+    "socialism": 74,
+    "communism": 8,
+    "classification": "Social Welfare Mixed Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 56.1,
+      "heritagePropertyRights": 65.8,
+      "govExpenditurePctGdp": 57.8,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 23.2,
+      "publicHealthSharePct": 71
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "Bjørnskov-Rode Regime Data (QoG 2026)"
+    ]
+  },
+  "DO": {
+    "capitalism": 66,
+    "socialism": 28,
+    "communism": 8,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 63.8,
+      "heritagePropertyRights": 53.9,
+      "fraserScore": 7.32,
+      "govExpenditurePctGdp": 19.3,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 13.9,
+      "publicHealthSharePct": 58,
+      "vdemEgalitarian": 0.45
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "DZ": {
+    "capitalism": 44,
+    "socialism": 44,
+    "communism": 11,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 45.8,
+      "heritagePropertyRights": 27.7,
+      "fraserScore": 4.46,
+      "govExpenditurePctGdp": 36.8,
+      "govExpenditureYear": 2025,
+      "publicHealthSharePct": 47,
+      "vdemEgalitarian": 0.72
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "EC": {
+    "capitalism": 55,
+    "socialism": 46,
+    "communism": 10,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 55.6,
+      "heritagePropertyRights": 33.2,
+      "fraserScore": 6.14,
+      "govExpenditurePctGdp": 38.4,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 15.1,
+      "publicHealthSharePct": 61,
+      "vdemEgalitarian": 0.51
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "EE": {
+    "capitalism": 79,
+    "socialism": 73,
+    "communism": 3,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 78.7,
+      "heritagePropertyRights": 93.6,
+      "fraserScore": 7.67,
+      "govExpenditurePctGdp": 45.1,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 32.6,
+      "publicHealthSharePct": 75,
+      "vdemEgalitarian": 0.9
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "EG": {
+    "capitalism": 53,
+    "socialism": 21,
+    "communism": 9,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 50.3,
+      "heritagePropertyRights": 35.5,
+      "fraserScore": 5.36,
+      "govExpenditurePctGdp": 22.7,
+      "govExpenditureYear": 2025,
+      "publicHealthSharePct": 38,
+      "vdemEgalitarian": 0.29
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "ER": {
+    "capitalism": 30,
+    "socialism": 30,
+    "communism": 25,
+    "classification": "State-Dominated Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 39.6,
+      "heritagePropertyRights": 4.8,
+      "govExpenditurePctGdp": 31.3,
+      "govExpenditureYear": 2019,
+      "publicHealthSharePct": 23,
+      "vdemEgalitarian": 0.5
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "IMF WEO (2019)",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "ES": {
+    "capitalism": 73,
+    "socialism": 75,
+    "communism": 5,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 66.8,
+      "heritagePropertyRights": 88,
+      "fraserScore": 7.54,
+      "govExpenditurePctGdp": 45.3,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 36.8,
+      "publicHealthSharePct": 74,
+      "vdemEgalitarian": 0.82
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "ET": {
+    "capitalism": 45,
+    "socialism": 9,
+    "communism": 13,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 48.1,
+      "heritagePropertyRights": 22.1,
+      "fraserScore": 5.24,
+      "govExpenditurePctGdp": 12,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 7.1,
+      "publicHealthSharePct": 25,
+      "vdemEgalitarian": 0.49
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "FI": {
+    "capitalism": 81,
+    "socialism": 93,
+    "communism": 2,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 76.6,
+      "heritagePropertyRights": 99.9,
+      "fraserScore": 7.87,
+      "govExpenditurePctGdp": 57.5,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 43.4,
+      "publicHealthSharePct": 82,
+      "vdemEgalitarian": 0.9
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "FJ": {
+    "capitalism": 60,
+    "socialism": 48,
+    "communism": 7,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 59.5,
+      "heritagePropertyRights": 59.9,
+      "fraserScore": 5.99,
+      "govExpenditurePctGdp": 30.9,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 18.5,
+      "publicHealthSharePct": 80,
+      "vdemEgalitarian": 0.58
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "FM": {
+    "capitalism": 57,
+    "socialism": 58,
+    "communism": 9,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 62.9,
+      "heritagePropertyRights": 75.3,
+      "govExpenditurePctGdp": 59.6,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 21.7,
+      "publicHealthSharePct": 11
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "Bjørnskov-Rode Regime Data (QoG 2026)"
+    ]
+  },
+  "FR": {
+    "capitalism": 74,
+    "socialism": 92,
+    "communism": 4,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 64.6,
+      "heritagePropertyRights": 91.2,
+      "fraserScore": 7.49,
+      "govExpenditurePctGdp": 57.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 45.8,
+      "publicHealthSharePct": 75,
+      "vdemEgalitarian": 0.86
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "GA": {
+    "capitalism": 53,
+    "socialism": 44,
+    "communism": 9,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 56.6,
+      "heritagePropertyRights": 30,
+      "fraserScore": 5.28,
+      "govExpenditurePctGdp": 31.5,
+      "govExpenditureYear": 2025,
+      "publicHealthSharePct": 64,
+      "vdemEgalitarian": 0.64
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "GB": {
+    "capitalism": 78,
+    "socialism": 74,
+    "communism": 3,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 70.4,
+      "heritagePropertyRights": 93.6,
+      "fraserScore": 7.88,
+      "govExpenditurePctGdp": 43.5,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 35.1,
+      "publicHealthSharePct": 83,
+      "vdemEgalitarian": 0.81
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "GE": {
+    "capitalism": 72,
+    "socialism": 43,
+    "communism": 7,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 69.6,
+      "heritagePropertyRights": 53,
+      "fraserScore": 7.66,
+      "govExpenditurePctGdp": 28.4,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 23.7,
+      "publicHealthSharePct": 42,
+      "vdemEgalitarian": 0.78
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "GH": {
+    "capitalism": 59,
+    "socialism": 28,
+    "communism": 7,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 57.3,
+      "heritagePropertyRights": 50.2,
+      "fraserScore": 5.96,
+      "govExpenditurePctGdp": 17,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 13.1,
+      "publicHealthSharePct": 55,
+      "vdemEgalitarian": 0.67
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "GM": {
+    "capitalism": 61,
+    "socialism": 31,
+    "communism": 9,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 56.3,
+      "heritagePropertyRights": 55.4,
+      "fraserScore": 6.85,
+      "govExpenditurePctGdp": 27.6,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 9.1,
+      "publicHealthSharePct": 45,
+      "vdemEgalitarian": 0.64
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "GN": {
+    "capitalism": 51,
+    "socialism": 16,
+    "communism": 11,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 53.1,
+      "heritagePropertyRights": 21.3,
+      "fraserScore": 5.63,
+      "govExpenditurePctGdp": 18.9,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 11.7,
+      "publicHealthSharePct": 18,
+      "vdemEgalitarian": 0.41
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "GQ": {
+    "capitalism": 38,
+    "socialism": 10,
+    "communism": 12,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 47.4,
+      "heritagePropertyRights": 16.9,
+      "govExpenditurePctGdp": 16.9,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 6.1,
+      "publicHealthSharePct": 26,
+      "vdemEgalitarian": 0.33
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "GR": {
+    "capitalism": 67,
+    "socialism": 76,
+    "communism": 6,
+    "classification": "Social Welfare Mixed Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 63.2,
+      "heritagePropertyRights": 78,
+      "fraserScore": 6.85,
+      "govExpenditurePctGdp": 48.3,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 41.2,
+      "publicHealthSharePct": 54,
+      "vdemEgalitarian": 0.86
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "GT": {
+    "capitalism": 67,
+    "socialism": 13,
+    "communism": 8,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 63.5,
+      "heritagePropertyRights": 39.1,
+      "fraserScore": 7.45,
+      "govExpenditurePctGdp": 14.5,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 12.5,
+      "publicHealthSharePct": 33,
+      "vdemEgalitarian": 0.27
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "GW": {
+    "capitalism": 44,
+    "socialism": 16,
+    "communism": 12,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 43.2,
+      "heritagePropertyRights": 28.4,
+      "fraserScore": 5.32,
+      "govExpenditurePctGdp": 19.4,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 9.4,
+      "publicHealthSharePct": 14,
+      "vdemEgalitarian": 0.47
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "GY": {
+    "capitalism": 55,
+    "socialism": 36,
+    "communism": 9,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 58.7,
+      "heritagePropertyRights": 46.7,
+      "fraserScore": 5.6,
+      "govExpenditurePctGdp": 23.5,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 9.6,
+      "publicHealthSharePct": 72,
+      "vdemEgalitarian": 0.67
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "HN": {
+    "capitalism": 63,
+    "socialism": 32,
+    "communism": 8,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 59.1,
+      "heritagePropertyRights": 35.7,
+      "fraserScore": 6.92,
+      "govExpenditurePctGdp": 25,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 21.6,
+      "publicHealthSharePct": 41,
+      "vdemEgalitarian": 0.39
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "HR": {
+    "capitalism": 71,
+    "socialism": 81,
+    "communism": 5,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 67.5,
+      "heritagePropertyRights": 81.1,
+      "fraserScore": 7.07,
+      "govExpenditurePctGdp": 50.1,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 36.8,
+      "publicHealthSharePct": 84,
+      "vdemEgalitarian": 0.77
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "HT": {
+    "capitalism": 45,
+    "socialism": 2,
+    "communism": 15,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 46.1,
+      "heritagePropertyRights": 6.6,
+      "fraserScore": 5.8,
+      "govExpenditurePctGdp": 5.4,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 3.8,
+      "publicHealthSharePct": 11,
+      "vdemEgalitarian": 0.14
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "HU": {
+    "capitalism": 70,
+    "socialism": 72,
+    "communism": 5,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 62.5,
+      "heritagePropertyRights": 67.3,
+      "fraserScore": 7.12,
+      "govExpenditurePctGdp": 47.3,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 35.1,
+      "publicHealthSharePct": 72,
+      "vdemEgalitarian": 0.63
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "ID": {
+    "capitalism": 65,
+    "socialism": 21,
+    "communism": 8,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 65.1,
+      "heritagePropertyRights": 39.7,
+      "fraserScore": 6.96,
+      "govExpenditurePctGdp": 16.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 10.4,
+      "publicHealthSharePct": 52,
+      "vdemEgalitarian": 0.47
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "IE": {
+    "capitalism": 82,
+    "socialism": 47,
+    "communism": 3,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 83.3,
+      "heritagePropertyRights": 94.4,
+      "fraserScore": 8.02,
+      "govExpenditurePctGdp": 22.3,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 20.3,
+      "publicHealthSharePct": 77,
+      "vdemEgalitarian": 0.87
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "IL": {
+    "capitalism": 74,
+    "socialism": 68,
+    "communism": 5,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 68.4,
+      "heritagePropertyRights": 73.1,
+      "fraserScore": 7.44,
+      "govExpenditurePctGdp": 43.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 32.8,
+      "publicHealthSharePct": 66,
+      "vdemEgalitarian": 0.8
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "IN": {
+    "capitalism": 58,
+    "socialism": 32,
+    "communism": 9,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 52.5,
+      "heritagePropertyRights": 48.3,
+      "fraserScore": 6.58,
+      "govExpenditurePctGdp": 28.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 17.3,
+      "publicHealthSharePct": 39,
+      "vdemEgalitarian": 0.45
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "IQ": {
+    "capitalism": 38,
+    "socialism": 43,
+    "communism": 13,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritagePropertyRights": 8.3,
+      "fraserScore": 5.25,
+      "govExpenditurePctGdp": 42.6,
+      "govExpenditureYear": 2025,
+      "publicHealthSharePct": 51,
+      "vdemEgalitarian": 0.41
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "IR": {
+    "capitalism": 38,
+    "socialism": 22,
+    "communism": 23,
+    "classification": "State-Dominated Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 41.8,
+      "heritagePropertyRights": 20.2,
+      "fraserScore": 4.63,
+      "govExpenditurePctGdp": 14.6,
+      "govExpenditureYear": 2025,
+      "publicHealthSharePct": 49,
+      "vdemEgalitarian": 0.49
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "IS": {
+    "capitalism": 78,
+    "socialism": 78,
+    "communism": 4,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 75,
+      "heritagePropertyRights": 94.9,
+      "fraserScore": 7.84,
+      "govExpenditurePctGdp": 45.7,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 35.1,
+      "publicHealthSharePct": 85,
+      "vdemEgalitarian": 0.91
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "IT": {
+    "capitalism": 72,
+    "socialism": 85,
+    "communism": 5,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 63.3,
+      "heritagePropertyRights": 84.8,
+      "fraserScore": 7.22,
+      "govExpenditurePctGdp": 51.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 42.1,
+      "publicHealthSharePct": 74,
+      "vdemEgalitarian": 0.91
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "JM": {
+    "capitalism": 69,
+    "socialism": 58,
+    "communism": 7,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 68.2,
+      "heritagePropertyRights": 66.8,
+      "fraserScore": 7.32,
+      "govExpenditurePctGdp": 32.3,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 27.3,
+      "publicHealthSharePct": 76,
+      "vdemEgalitarian": 0.81
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "JO": {
+    "capitalism": 68,
+    "socialism": 37,
+    "communism": 7,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 59.3,
+      "heritagePropertyRights": 52.3,
+      "fraserScore": 7.33,
+      "govExpenditurePctGdp": 33.6,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 17.5,
+      "publicHealthSharePct": 36,
+      "vdemEgalitarian": 0.52
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "JP": {
+    "capitalism": 75,
+    "socialism": 72,
+    "communism": 5,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 70.3,
+      "heritagePropertyRights": 94.2,
+      "fraserScore": 7.9,
+      "govExpenditurePctGdp": 37,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 34.9,
+      "publicHealthSharePct": 86,
+      "vdemEgalitarian": 0.93
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "KE": {
+    "capitalism": 60,
+    "socialism": 31,
+    "communism": 9,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 55.5,
+      "heritagePropertyRights": 40.2,
+      "fraserScore": 6.82,
+      "govExpenditurePctGdp": 24,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 14,
+      "publicHealthSharePct": 47,
+      "vdemEgalitarian": 0.62
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "KG": {
+    "capitalism": 59,
+    "socialism": 51,
+    "communism": 9,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 56,
+      "heritagePropertyRights": 22.9,
+      "fraserScore": 6.53,
+      "govExpenditurePctGdp": 35.9,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 25.9,
+      "publicHealthSharePct": 54,
+      "vdemEgalitarian": 0.6
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "KH": {
+    "capitalism": 61,
+    "socialism": 12,
+    "communism": 9,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 58.7,
+      "heritagePropertyRights": 38.1,
+      "fraserScore": 6.85,
+      "govExpenditurePctGdp": 16,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 13.5,
+      "publicHealthSharePct": 25,
+      "vdemEgalitarian": 0.23
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "KI": {
+    "capitalism": 53,
+    "socialism": 75,
+    "communism": 9,
+    "classification": "Social Welfare Mixed Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 50.8,
+      "heritagePropertyRights": 69.6,
+      "govExpenditurePctGdp": 88.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 20.2,
+      "publicHealthSharePct": 81
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "Bjørnskov-Rode Regime Data (QoG 2026)"
+    ]
+  },
+  "KM": {
+    "capitalism": 51,
+    "socialism": 19,
+    "communism": 11,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 52.7,
+      "heritagePropertyRights": 25.3,
+      "fraserScore": 5.56,
+      "govExpenditurePctGdp": 21.4,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 7.8,
+      "publicHealthSharePct": 10,
+      "vdemEgalitarian": 0.59
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "KP": {
+    "capitalism": 4,
+    "socialism": 86,
+    "communism": 97,
+    "classification": "Totalitarian Command Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 3.1,
+      "heritagePropertyRights": 16.3,
+      "vdemEgalitarian": 0.3,
+      "isCommunistRegime": true,
+      "isMarxistLeninist": true
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "KR": {
+    "capitalism": 74,
+    "socialism": 60,
+    "communism": 5,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 73.7,
+      "heritagePropertyRights": 89.6,
+      "fraserScore": 7.52,
+      "govExpenditurePctGdp": 35.9,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 29.7,
+      "publicHealthSharePct": 63,
+      "vdemEgalitarian": 0.87
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "KW": {
+    "capitalism": 60,
+    "socialism": 57,
+    "communism": 9,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 59.9,
+      "heritagePropertyRights": 42,
+      "fraserScore": 6.45,
+      "govExpenditurePctGdp": 48.8,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 0.9,
+      "publicHealthSharePct": 87,
+      "vdemEgalitarian": 0.6
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "KZ": {
+    "capitalism": 64,
+    "socialism": 37,
+    "communism": 8,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 64.2,
+      "heritagePropertyRights": 54.9,
+      "fraserScore": 6.89,
+      "govExpenditurePctGdp": 21.6,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 20.5,
+      "publicHealthSharePct": 62,
+      "vdemEgalitarian": 0.58
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "LA": {
+    "capitalism": 52,
+    "socialism": 18,
+    "communism": 81,
+    "classification": "Market-Socialist Communist State",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 50.9,
+      "heritagePropertyRights": 41.1,
+      "fraserScore": 5.86,
+      "govExpenditurePctGdp": 19.7,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 10.6,
+      "publicHealthSharePct": 31,
+      "vdemEgalitarian": 0.41,
+      "isCommunistRegime": true,
+      "isMarxistLeninist": true
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "LB": {
+    "capitalism": 45,
+    "socialism": 14,
+    "communism": 13,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 43.1,
+      "heritagePropertyRights": 21.8,
+      "fraserScore": 5.35,
+      "govExpenditurePctGdp": 15.5,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 5.8,
+      "publicHealthSharePct": 34,
+      "vdemEgalitarian": 0.53
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "LC": {
+    "capitalism": 61,
+    "socialism": 28,
+    "communism": 8,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 67.5,
+      "heritagePropertyRights": 64.3,
+      "govExpenditurePctGdp": 25.5,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 17,
+      "publicHealthSharePct": 42
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "Bjørnskov-Rode Regime Data (QoG 2026)"
+    ]
+  },
+  "LI": {
+    "capitalism": 84,
+    "socialism": 53,
+    "communism": 3,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritagePropertyRights": 93.1,
+      "taxRevenuePctGdp": 28.1
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "ICTD/UNU-WIDER via QoG",
+      "Bjørnskov-Rode Regime Data (QoG 2026)"
+    ]
+  },
+  "LK": {
+    "capitalism": 53,
+    "socialism": 21,
+    "communism": 10,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 50.3,
+      "heritagePropertyRights": 47.3,
+      "fraserScore": 5.87,
+      "govExpenditurePctGdp": 19,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 7.4,
+      "publicHealthSharePct": 40,
+      "vdemEgalitarian": 0.62
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "LR": {
+    "capitalism": 51,
+    "socialism": 23,
+    "communism": 11,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 49.8,
+      "heritagePropertyRights": 40.4,
+      "fraserScore": 5.87,
+      "govExpenditurePctGdp": 23,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 12.3,
+      "publicHealthSharePct": 10,
+      "vdemEgalitarian": 0.57
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "LS": {
+    "capitalism": 55,
+    "socialism": 67,
+    "communism": 10,
+    "classification": "Social Welfare Mixed Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 54.9,
+      "heritagePropertyRights": 41.7,
+      "fraserScore": 5.96,
+      "govExpenditurePctGdp": 49.8,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 30.4,
+      "publicHealthSharePct": 51,
+      "vdemEgalitarian": 0.78
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "LT": {
+    "capitalism": 77,
+    "socialism": 67,
+    "communism": 4,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 75.3,
+      "heritagePropertyRights": 91.8,
+      "fraserScore": 7.51,
+      "govExpenditurePctGdp": 41.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 31.5,
+      "publicHealthSharePct": 65,
+      "vdemEgalitarian": 0.87
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "LU": {
+    "capitalism": 83,
+    "socialism": 84,
+    "communism": 2,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 79.7,
+      "heritagePropertyRights": 96.6,
+      "fraserScore": 7.98,
+      "govExpenditurePctGdp": 49.1,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 38.3,
+      "publicHealthSharePct": 87,
+      "vdemEgalitarian": 0.94
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "LV": {
+    "capitalism": 75,
+    "socialism": 69,
+    "communism": 4,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 71.6,
+      "heritagePropertyRights": 88.8,
+      "fraserScore": 7.52,
+      "govExpenditurePctGdp": 45.4,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 30.8,
+      "publicHealthSharePct": 65,
+      "vdemEgalitarian": 0.86
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "LY": {
+    "capitalism": 32,
+    "socialism": 57,
+    "communism": 22,
+    "classification": "State-Dominated Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritagePropertyRights": 6.3,
+      "fraserScore": 4.65,
+      "govExpenditurePctGdp": 101.7,
+      "govExpenditureYear": 2025,
+      "publicHealthSharePct": 68,
+      "vdemEgalitarian": 0.37
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "MA": {
+    "capitalism": 66,
+    "socialism": 40,
+    "communism": 5,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 61.8,
+      "heritagePropertyRights": 55.2,
+      "fraserScore": 6.46,
+      "govExpenditurePctGdp": 31,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 22.1,
+      "publicHealthSharePct": 41,
+      "vdemEgalitarian": 0.56
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "MD": {
+    "capitalism": 61,
+    "socialism": 62,
+    "communism": 8,
+    "classification": "Social Welfare Mixed Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 58.1,
+      "heritagePropertyRights": 40.4,
+      "fraserScore": 6.49,
+      "govExpenditurePctGdp": 39.4,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 29.9,
+      "publicHealthSharePct": 65,
+      "vdemEgalitarian": 0.78
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "ME": {
+    "capitalism": 66,
+    "socialism": 71,
+    "communism": 8,
+    "classification": "Social Welfare Mixed Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 63.8,
+      "heritagePropertyRights": 60.9,
+      "fraserScore": 7.15,
+      "govExpenditurePctGdp": 45,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 36.8,
+      "publicHealthSharePct": 63,
+      "vdemEgalitarian": 0.78
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "MG": {
+    "capitalism": 55,
+    "socialism": 10,
+    "communism": 10,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 57,
+      "heritagePropertyRights": 39.8,
+      "fraserScore": 5.95,
+      "govExpenditurePctGdp": 13.5,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 9.9,
+      "publicHealthSharePct": 29,
+      "vdemEgalitarian": 0.32
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "MK": {
+    "capitalism": 66,
+    "socialism": 53,
+    "communism": 7,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 63.3,
+      "heritagePropertyRights": 56.2,
+      "fraserScore": 6.74,
+      "govExpenditurePctGdp": 36.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 27.7,
+      "publicHealthSharePct": 57,
+      "vdemEgalitarian": 0.6
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "ML": {
+    "capitalism": 51,
+    "socialism": 25,
+    "communism": 11,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 52.1,
+      "heritagePropertyRights": 13.8,
+      "fraserScore": 5.63,
+      "govExpenditurePctGdp": 20.1,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 14,
+      "publicHealthSharePct": 39,
+      "vdemEgalitarian": 0.57
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "MM": {
+    "capitalism": 41,
+    "socialism": 15,
+    "communism": 19,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 44.5,
+      "heritagePropertyRights": 5.7,
+      "fraserScore": 4.54,
+      "govExpenditurePctGdp": 25.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 6.4,
+      "publicHealthSharePct": 11,
+      "vdemEgalitarian": 0.21
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "MN": {
+    "capitalism": 64,
+    "socialism": 49,
+    "communism": 8,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 63.9,
+      "heritagePropertyRights": 49.2,
+      "fraserScore": 6.86,
+      "govExpenditurePctGdp": 34.6,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 31.3,
+      "publicHealthSharePct": 35,
+      "vdemEgalitarian": 0.64
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "MR": {
+    "capitalism": 53,
+    "socialism": 23,
+    "communism": 11,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 53.9,
+      "heritagePropertyRights": 32.6,
+      "fraserScore": 5.91,
+      "govExpenditurePctGdp": 22.8,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 13.5,
+      "publicHealthSharePct": 39,
+      "vdemEgalitarian": 0.32
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "MT": {
+    "capitalism": 74,
+    "socialism": 62,
+    "communism": 5,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 68.2,
+      "heritagePropertyRights": 85.5,
+      "fraserScore": 7.82,
+      "govExpenditurePctGdp": 36.9,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 28.1,
+      "publicHealthSharePct": 67,
+      "vdemEgalitarian": 0.9
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "MU": {
+    "capitalism": 77,
+    "socialism": 44,
+    "communism": 4,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 73,
+      "heritagePropertyRights": 83.9,
+      "fraserScore": 7.79,
+      "govExpenditurePctGdp": 30.7,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 20.6,
+      "publicHealthSharePct": 47,
+      "vdemEgalitarian": 0.75
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "MV": {
+    "capitalism": 47,
+    "socialism": 54,
+    "communism": 10,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 47.6,
+      "heritagePropertyRights": 52.2,
+      "govExpenditurePctGdp": 37,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 20.4,
+      "publicHealthSharePct": 78,
+      "vdemEgalitarian": 0.59
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "MW": {
+    "capitalism": 52,
+    "socialism": 28,
+    "communism": 10,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 50.7,
+      "heritagePropertyRights": 49.5,
+      "fraserScore": 5.48,
+      "govExpenditurePctGdp": 29,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 13.5,
+      "publicHealthSharePct": 14,
+      "vdemEgalitarian": 0.52
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "MX": {
+    "capitalism": 65,
+    "socialism": 34,
+    "communism": 7,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 59.8,
+      "heritagePropertyRights": 37.6,
+      "fraserScore": 6.94,
+      "govExpenditurePctGdp": 29.8,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 13.4,
+      "publicHealthSharePct": 52,
+      "vdemEgalitarian": 0.46
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "MY": {
+    "capitalism": 71,
+    "socialism": 31,
+    "communism": 7,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 68,
+      "heritagePropertyRights": 62.7,
+      "fraserScore": 7.56,
+      "govExpenditurePctGdp": 23.4,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 11.6,
+      "publicHealthSharePct": 51,
+      "vdemEgalitarian": 0.68
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "MZ": {
+    "capitalism": 52,
+    "socialism": 35,
+    "communism": 11,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 49.6,
+      "heritagePropertyRights": 29.7,
+      "fraserScore": 5.86,
+      "govExpenditurePctGdp": 30.9,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 20.3,
+      "publicHealthSharePct": 31,
+      "vdemEgalitarian": 0.51
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "NA": {
+    "capitalism": 60,
+    "socialism": 48,
+    "communism": 9,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 60.2,
+      "heritagePropertyRights": 63.1,
+      "fraserScore": 6.23,
+      "govExpenditurePctGdp": 38.8,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 27,
+      "publicHealthSharePct": 46,
+      "vdemEgalitarian": 0.41
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "NE": {
+    "capitalism": 50,
+    "socialism": 18,
+    "communism": 12,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 51,
+      "heritagePropertyRights": 16.6,
+      "fraserScore": 5.7,
+      "govExpenditurePctGdp": 15.6,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 9.1,
+      "publicHealthSharePct": 35,
+      "vdemEgalitarian": 0.63
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "NG": {
+    "capitalism": 52,
+    "socialism": 12,
+    "communism": 12,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 54.8,
+      "heritagePropertyRights": 29.7,
+      "fraserScore": 5.96,
+      "govExpenditurePctGdp": 12,
+      "govExpenditureYear": 2025,
+      "publicHealthSharePct": 15,
+      "vdemEgalitarian": 0.46
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "NI": {
+    "capitalism": 57,
+    "socialism": 38,
+    "communism": 10,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 53.6,
+      "heritagePropertyRights": 23.8,
+      "fraserScore": 6.42,
+      "govExpenditurePctGdp": 25.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 27.8,
+      "publicHealthSharePct": 58,
+      "vdemEgalitarian": 0.25
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "NL": {
+    "capitalism": 81,
+    "socialism": 76,
+    "communism": 2,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 78.5,
+      "heritagePropertyRights": 96,
+      "fraserScore": 7.74,
+      "govExpenditurePctGdp": 45.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 38.1,
+      "publicHealthSharePct": 69,
+      "vdemEgalitarian": 0.9
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "NO": {
+    "capitalism": 79,
+    "socialism": 87,
+    "communism": 3,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 78.8,
+      "heritagePropertyRights": 99.6,
+      "fraserScore": 7.58,
+      "govExpenditurePctGdp": 48.7,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 43.4,
+      "publicHealthSharePct": 86,
+      "vdemEgalitarian": 0.96
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "NP": {
+    "capitalism": 54,
+    "socialism": 27,
+    "communism": 12,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 52.9,
+      "heritagePropertyRights": 38.8,
+      "fraserScore": 6.54,
+      "govExpenditurePctGdp": 21.5,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 17.4,
+      "publicHealthSharePct": 32,
+      "vdemEgalitarian": 0.59
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "NZ": {
+    "capitalism": 82,
+    "socialism": 73,
+    "communism": 3,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 77.8,
+      "heritagePropertyRights": 85.4,
+      "fraserScore": 8.39,
+      "govExpenditurePctGdp": 41.5,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 34.3,
+      "publicHealthSharePct": 81,
+      "vdemEgalitarian": 0.87
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "OM": {
+    "capitalism": 67,
+    "socialism": 40,
+    "communism": 6,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 68.5,
+      "heritagePropertyRights": 71.8,
+      "fraserScore": 6.4,
+      "govExpenditurePctGdp": 28.7,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 3.8,
+      "publicHealthSharePct": 84,
+      "vdemEgalitarian": 0.6
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "PA": {
+    "capitalism": 70,
+    "socialism": 29,
+    "communism": 7,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 64.9,
+      "heritagePropertyRights": 56.7,
+      "fraserScore": 7.62,
+      "govExpenditurePctGdp": 20.9,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 12.6,
+      "publicHealthSharePct": 56,
+      "vdemEgalitarian": 0.55
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "PE": {
+    "capitalism": 69,
+    "socialism": 34,
+    "communism": 7,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 66.3,
+      "heritagePropertyRights": 44,
+      "fraserScore": 7.41,
+      "govExpenditurePctGdp": 21.4,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 16.9,
+      "publicHealthSharePct": 64,
+      "vdemEgalitarian": 0.52
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "PG": {
+    "capitalism": 53,
+    "socialism": 29,
+    "communism": 12,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 54.3,
+      "heritagePropertyRights": 45,
+      "fraserScore": 6.02,
+      "govExpenditurePctGdp": 19.1,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 14.8,
+      "publicHealthSharePct": 59,
+      "vdemEgalitarian": 0.49
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "PH": {
+    "capitalism": 67,
+    "socialism": 27,
+    "communism": 7,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 62.9,
+      "heritagePropertyRights": 45.8,
+      "fraserScore": 7.01,
+      "govExpenditurePctGdp": 24.6,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 14.6,
+      "publicHealthSharePct": 45,
+      "vdemEgalitarian": 0.32
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "PK": {
+    "capitalism": 53,
+    "socialism": 18,
+    "communism": 10,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 48.9,
+      "heritagePropertyRights": 25.7,
+      "fraserScore": 5.62,
+      "govExpenditurePctGdp": 21.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 11.7,
+      "publicHealthSharePct": 38,
+      "vdemEgalitarian": 0.22
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "PL": {
+    "capitalism": 72,
+    "socialism": 78,
+    "communism": 4,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 68.5,
+      "heritagePropertyRights": 71.8,
+      "fraserScore": 6.85,
+      "govExpenditurePctGdp": 50.9,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 34.4,
+      "publicHealthSharePct": 73,
+      "vdemEgalitarian": 0.86
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "PT": {
+    "capitalism": 75,
+    "socialism": 70,
+    "communism": 4,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 71.2,
+      "heritagePropertyRights": 88.9,
+      "fraserScore": 7.59,
+      "govExpenditurePctGdp": 42.7,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 36,
+      "publicHealthSharePct": 62,
+      "vdemEgalitarian": 0.86
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "PY": {
+    "capitalism": 69,
+    "socialism": 23,
+    "communism": 6,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 66.4,
+      "heritagePropertyRights": 44.2,
+      "fraserScore": 6.98,
+      "govExpenditurePctGdp": 19.8,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 11.5,
+      "publicHealthSharePct": 53,
+      "vdemEgalitarian": 0.31
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "QA": {
+    "capitalism": 68,
+    "socialism": 34,
+    "communism": 7,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 70.2,
+      "heritagePropertyRights": 66.2,
+      "fraserScore": 6.71,
+      "govExpenditurePctGdp": 27.8,
+      "govExpenditureYear": 2025,
+      "publicHealthSharePct": 82,
+      "vdemEgalitarian": 0.38
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "RO": {
+    "capitalism": 72,
+    "socialism": 63,
+    "communism": 5,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 65.4,
+      "heritagePropertyRights": 81,
+      "fraserScore": 7.41,
+      "govExpenditurePctGdp": 40.3,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 27.5,
+      "publicHealthSharePct": 78,
+      "vdemEgalitarian": 0.66
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "RS": {
+    "capitalism": 66,
+    "socialism": 70,
+    "communism": 7,
+    "classification": "Social Welfare Mixed Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 65,
+      "heritagePropertyRights": 57.2,
+      "fraserScore": 6.7,
+      "govExpenditurePctGdp": 43.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 38.4,
+      "publicHealthSharePct": 62,
+      "vdemEgalitarian": 0.76
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "RU": {
+    "capitalism": 51,
+    "socialism": 55,
+    "communism": 12,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 50.3,
+      "heritagePropertyRights": 18.6,
+      "fraserScore": 5.93,
+      "govExpenditurePctGdp": 39.1,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 25,
+      "publicHealthSharePct": 71,
+      "vdemEgalitarian": 0.46
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "RW": {
+    "capitalism": 60,
+    "socialism": 29,
+    "communism": 8,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 56.5,
+      "heritagePropertyRights": 60.3,
+      "fraserScore": 6.45,
+      "govExpenditurePctGdp": 23.3,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 15.6,
+      "publicHealthSharePct": 36,
+      "vdemEgalitarian": 0.6
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "SA": {
+    "capitalism": 65,
+    "socialism": 36,
+    "communism": 8,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 65.4,
+      "heritagePropertyRights": 51.4,
+      "fraserScore": 7.03,
+      "govExpenditurePctGdp": 29.1,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 7.2,
+      "publicHealthSharePct": 78,
+      "vdemEgalitarian": 0.43
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "SB": {
+    "capitalism": 44,
+    "socialism": 55,
+    "communism": 11,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 53.7,
+      "heritagePropertyRights": 55.8,
+      "govExpenditurePctGdp": 42.1,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 21,
+      "publicHealthSharePct": 69,
+      "vdemEgalitarian": 0.49
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "SC": {
+    "capitalism": 65,
+    "socialism": 57,
+    "communism": 8,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 66.5,
+      "heritagePropertyRights": 82.6,
+      "fraserScore": 6.98,
+      "govExpenditurePctGdp": 32.5,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 25.2,
+      "publicHealthSharePct": 74,
+      "vdemEgalitarian": 0.83
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "SD": {
+    "capitalism": 23,
+    "socialism": 6,
+    "communism": 15,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 32.5,
+      "heritagePropertyRights": 6.5,
+      "govExpenditurePctGdp": 6.1,
+      "govExpenditureYear": 2025
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "IMF WEO (2025)"
+    ]
+  },
+  "SE": {
+    "capitalism": 80,
+    "socialism": 86,
+    "communism": 2,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 77.8,
+      "heritagePropertyRights": 96.2,
+      "fraserScore": 7.61,
+      "govExpenditurePctGdp": 48.9,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 42.5,
+      "publicHealthSharePct": 86,
+      "vdemEgalitarian": 0.91
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "SG": {
+    "capitalism": 87,
+    "socialism": 29,
+    "communism": 2,
+    "classification": "Free-Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 84.4,
+      "heritagePropertyRights": 89.2,
+      "fraserScore": 8.55,
+      "govExpenditurePctGdp": 15.5,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 12,
+      "publicHealthSharePct": 57,
+      "vdemEgalitarian": 0.8
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "SI": {
+    "capitalism": 72,
+    "socialism": 79,
+    "communism": 5,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 69.7,
+      "heritagePropertyRights": 87.6,
+      "fraserScore": 7.14,
+      "govExpenditurePctGdp": 49.1,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 37.5,
+      "publicHealthSharePct": 73,
+      "vdemEgalitarian": 0.88
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "SK": {
+    "capitalism": 73,
+    "socialism": 77,
+    "communism": 5,
+    "classification": "Social Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 67.7,
+      "heritagePropertyRights": 82.6,
+      "fraserScore": 7.39,
+      "govExpenditurePctGdp": 47.9,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 35,
+      "publicHealthSharePct": 80,
+      "vdemEgalitarian": 0.8
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "SL": {
+    "capitalism": 48,
+    "socialism": 15,
+    "communism": 12,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 49.6,
+      "heritagePropertyRights": 32.9,
+      "fraserScore": 5.59,
+      "govExpenditurePctGdp": 17,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 5.9,
+      "publicHealthSharePct": 19,
+      "vdemEgalitarian": 0.65
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "SN": {
+    "capitalism": 57,
+    "socialism": 34,
+    "communism": 8,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 53.2,
+      "heritagePropertyRights": 57.4,
+      "fraserScore": 5.99,
+      "govExpenditurePctGdp": 27.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 18.9,
+      "publicHealthSharePct": 22,
+      "vdemEgalitarian": 0.73
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "SO": {
+    "capitalism": 34,
+    "socialism": 8,
+    "communism": 25,
+    "classification": "State-Dominated Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritagePropertyRights": 0.8,
+      "fraserScore": 5.95,
+      "taxRevenuePctGdp": 1.8,
+      "publicHealthSharePct": 7,
+      "vdemEgalitarian": 0.28
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "SR": {
+    "capitalism": 49,
+    "socialism": 52,
+    "communism": 12,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 53,
+      "heritagePropertyRights": 40.5,
+      "fraserScore": 5.46,
+      "govExpenditurePctGdp": 37.8,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 18.6,
+      "publicHealthSharePct": 66,
+      "vdemEgalitarian": 0.71
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "ST": {
+    "capitalism": 55,
+    "socialism": 31,
+    "communism": 9,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 60.6,
+      "heritagePropertyRights": 55.2,
+      "govExpenditurePctGdp": 22.1,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 10.6,
+      "publicHealthSharePct": 55,
+      "vdemEgalitarian": 0.68
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "SV": {
+    "capitalism": 65,
+    "socialism": 40,
+    "communism": 7,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 57.7,
+      "heritagePropertyRights": 42.7,
+      "fraserScore": 7.01,
+      "govExpenditurePctGdp": 30.7,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 21.1,
+      "publicHealthSharePct": 62,
+      "vdemEgalitarian": 0.3
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "SY": {
+    "capitalism": 30,
+    "socialism": 23,
+    "communism": 22,
+    "classification": "State-Dominated Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritagePropertyRights": 4,
+      "fraserScore": 4.28,
+      "govExpenditurePctGdp": 28.6,
+      "govExpenditureYear": 2010,
+      "publicHealthSharePct": 34,
+      "vdemEgalitarian": 0.18
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2010)",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "SZ": {
+    "capitalism": 54,
+    "socialism": 41,
+    "communism": 10,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 57.5,
+      "heritagePropertyRights": 42.5,
+      "fraserScore": 5.42,
+      "govExpenditurePctGdp": 36.6,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 22.9,
+      "publicHealthSharePct": 45,
+      "vdemEgalitarian": 0.22
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "TD": {
+    "capitalism": 46,
+    "socialism": 15,
+    "communism": 11,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 51.2,
+      "heritagePropertyRights": 17.2,
+      "fraserScore": 5.05,
+      "govExpenditurePctGdp": 18.6,
+      "govExpenditureYear": 2025,
+      "publicHealthSharePct": 22,
+      "vdemEgalitarian": 0.21
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "TG": {
+    "capitalism": 57,
+    "socialism": 23,
+    "communism": 9,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 51.6,
+      "heritagePropertyRights": 43.6,
+      "fraserScore": 6.07,
+      "govExpenditurePctGdp": 19.8,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 14.3,
+      "publicHealthSharePct": 11,
+      "vdemEgalitarian": 0.62
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "TH": {
+    "capitalism": 64,
+    "socialism": 37,
+    "communism": 8,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 62.2,
+      "heritagePropertyRights": 41.8,
+      "fraserScore": 6.94,
+      "govExpenditurePctGdp": 22.8,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 16.5,
+      "publicHealthSharePct": 73,
+      "vdemEgalitarian": 0.49
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "TJ": {
+    "capitalism": 55,
+    "socialism": 28,
+    "communism": 12,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 52.5,
+      "heritagePropertyRights": 28.4,
+      "fraserScore": 6.46,
+      "govExpenditurePctGdp": 30.9,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 19.7,
+      "publicHealthSharePct": 23,
+      "vdemEgalitarian": 0.2
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "TL": {
+    "capitalism": 53,
+    "socialism": 60,
+    "communism": 10,
+    "classification": "Social Welfare Mixed Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 47.9,
+      "heritagePropertyRights": 43.5,
+      "fraserScore": 5.77,
+      "govExpenditurePctGdp": 89.3,
+      "govExpenditureYear": 2025,
+      "publicHealthSharePct": 72,
+      "vdemEgalitarian": 0.55
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "TM": {
+    "capitalism": 36,
+    "socialism": 8,
+    "communism": 22,
+    "classification": "State-Dominated Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 47,
+      "heritagePropertyRights": 17.4,
+      "govExpenditurePctGdp": 14.1,
+      "govExpenditureYear": 2025,
+      "publicHealthSharePct": 15,
+      "vdemEgalitarian": 0.27
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "IMF WEO (2025)",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "TN": {
+    "capitalism": 52,
+    "socialism": 60,
+    "communism": 11,
+    "classification": "Social Welfare Mixed Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 48.1,
+      "heritagePropertyRights": 55.7,
+      "fraserScore": 5.94,
+      "govExpenditurePctGdp": 34.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 34.8,
+      "publicHealthSharePct": 57,
+      "vdemEgalitarian": 0.82
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "TO": {
+    "capitalism": 55,
+    "socialism": 57,
+    "communism": 9,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 58.9,
+      "heritagePropertyRights": 71.1,
+      "govExpenditurePctGdp": 47.8,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 23.1,
+      "publicHealthSharePct": 49
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "Bjørnskov-Rode Regime Data (QoG 2026)"
+    ]
+  },
+  "TR": {
+    "capitalism": 57,
+    "socialism": 49,
+    "communism": 8,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 55,
+      "heritagePropertyRights": 36.4,
+      "fraserScore": 5.57,
+      "govExpenditurePctGdp": 32.3,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 20.9,
+      "publicHealthSharePct": 75,
+      "vdemEgalitarian": 0.54
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "TT": {
+    "capitalism": 61,
+    "socialism": 44,
+    "communism": 9,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 62.4,
+      "heritagePropertyRights": 47.3,
+      "fraserScore": 6.64,
+      "govExpenditurePctGdp": 32.3,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 18.8,
+      "publicHealthSharePct": 45,
+      "vdemEgalitarian": 0.8
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "TW": {
+    "capitalism": 77,
+    "socialism": 28,
+    "communism": 5,
+    "classification": "Free-Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 79.8,
+      "heritagePropertyRights": 83.4,
+      "fraserScore": 7.71,
+      "govExpenditurePctGdp": 14.5,
+      "govExpenditureYear": 2025,
+      "vdemEgalitarian": 0.9
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "TZ": {
+    "capitalism": 59,
+    "socialism": 26,
+    "communism": 9,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 59,
+      "heritagePropertyRights": 45.2,
+      "fraserScore": 6.4,
+      "govExpenditurePctGdp": 19.9,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 12,
+      "publicHealthSharePct": 32,
+      "vdemEgalitarian": 0.79
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "UA": {
+    "capitalism": 51,
+    "socialism": 74,
+    "communism": 11,
+    "classification": "Social Welfare Mixed Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritagePropertyRights": 21.6,
+      "fraserScore": 5.12,
+      "govExpenditurePctGdp": 74.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 31.9,
+      "publicHealthSharePct": 52,
+      "vdemEgalitarian": 0.7
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "UG": {
+    "capitalism": 56,
+    "socialism": 20,
+    "communism": 11,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 52.4,
+      "heritagePropertyRights": 42.2,
+      "fraserScore": 6.75,
+      "govExpenditurePctGdp": 21.6,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 11.7,
+      "publicHealthSharePct": 22,
+      "vdemEgalitarian": 0.46
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "US": {
+    "capitalism": 80,
+    "socialism": 55,
+    "communism": 3,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 72.8,
+      "heritagePropertyRights": 91.6,
+      "fraserScore": 8.09,
+      "govExpenditurePctGdp": 37.6,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 27.3,
+      "publicHealthSharePct": 55,
+      "vdemEgalitarian": 0.68
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "UY": {
+    "capitalism": 68,
+    "socialism": 55,
+    "communism": 7,
+    "classification": "Mixed Market Capitalism",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 69.8,
+      "heritagePropertyRights": 87.4,
+      "fraserScore": 7.04,
+      "govExpenditurePctGdp": 31.5,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 25.9,
+      "publicHealthSharePct": 71,
+      "vdemEgalitarian": 0.8
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "UZ": {
+    "capitalism": 62,
+    "socialism": 32,
+    "communism": 7,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 60.3,
+      "heritagePropertyRights": 43.1,
+      "govExpenditurePctGdp": 27.4,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 19.4,
+      "publicHealthSharePct": 34,
+      "vdemEgalitarian": 0.46
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "VC": {
+    "capitalism": 60,
+    "socialism": 59,
+    "communism": 7,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 60,
+      "heritagePropertyRights": 65.2,
+      "govExpenditurePctGdp": 41.4,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 26.2,
+      "publicHealthSharePct": 69
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "Bjørnskov-Rode Regime Data (QoG 2026)"
+    ]
+  },
+  "VE": {
+    "capitalism": 25,
+    "socialism": 25,
+    "communism": 70,
+    "classification": "State-Controlled Socialist Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 27.3,
+      "heritagePropertyRights": 0,
+      "fraserScore": 3.02,
+      "govExpenditurePctGdp": 21.1,
+      "govExpenditureYear": 2025,
+      "publicHealthSharePct": 45,
+      "vdemEgalitarian": 0.28,
+      "isCommunistRegime": true
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "VN": {
+    "capitalism": 62,
+    "socialism": 28,
+    "communism": 72,
+    "classification": "Market-Socialist Communist State",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 64.4,
+      "heritagePropertyRights": 47.3,
+      "fraserScore": 6.23,
+      "govExpenditurePctGdp": 21,
+      "govExpenditureYear": 2025,
+      "publicHealthSharePct": 44,
+      "vdemEgalitarian": 0.62,
+      "isCommunistRegime": true,
+      "isMarxistLeninist": true
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "VU": {
+    "capitalism": 58,
+    "socialism": 41,
+    "communism": 8,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 61.1,
+      "heritagePropertyRights": 62.1,
+      "govExpenditurePctGdp": 32.9,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 16.2,
+      "publicHealthSharePct": 40,
+      "vdemEgalitarian": 0.74
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "WS": {
+    "capitalism": 60,
+    "socialism": 47,
+    "communism": 9,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 68,
+      "heritagePropertyRights": 77.1,
+      "govExpenditurePctGdp": 26.4,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 25.6,
+      "publicHealthSharePct": 80
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "Bjørnskov-Rode Regime Data (QoG 2026)"
+    ]
+  },
+  "XK": {
+    "capitalism": 59,
+    "socialism": 28,
+    "communism": 9,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 62.4,
+      "heritagePropertyRights": 50.6,
+      "govExpenditurePctGdp": 31.1,
+      "govExpenditureYear": 2025
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "IMF WEO (2025)"
+    ]
+  },
+  "YE": {
+    "capitalism": 31,
+    "socialism": 7,
+    "communism": 23,
+    "classification": "State-Dominated Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritagePropertyRights": 3.5,
+      "fraserScore": 4.68,
+      "govExpenditurePctGdp": 17.3,
+      "govExpenditureYear": 2025,
+      "publicHealthSharePct": 5,
+      "vdemEgalitarian": 0.04
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "ZA": {
+    "capitalism": 60,
+    "socialism": 54,
+    "communism": 9,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 58.6,
+      "heritagePropertyRights": 48.8,
+      "fraserScore": 6.65,
+      "govExpenditurePctGdp": 34.1,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 28.1,
+      "publicHealthSharePct": 62,
+      "vdemEgalitarian": 0.68
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "ZM": {
+    "capitalism": 55,
+    "socialism": 37,
+    "communism": 10,
+    "classification": "Mixed Market Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 51.9,
+      "heritagePropertyRights": 43.9,
+      "fraserScore": 6.17,
+      "govExpenditurePctGdp": 29.7,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 16.1,
+      "publicHealthSharePct": 48,
+      "vdemEgalitarian": 0.59
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  },
+  "ZW": {
+    "capitalism": 32,
+    "socialism": 17,
+    "communism": 14,
+    "classification": "State-Regulated Developing Economy",
+    "dataYear": 2026,
+    "metrics": {
+      "heritageScore": 35.2,
+      "heritagePropertyRights": 19.4,
+      "fraserScore": 3.53,
+      "govExpenditurePctGdp": 14.2,
+      "govExpenditureYear": 2025,
+      "taxRevenuePctGdp": 14.9,
+      "publicHealthSharePct": 32,
+      "vdemEgalitarian": 0.46
+    },
+    "sources": [
+      "Heritage Foundation (2026)",
+      "Fraser Institute EFW via QoG (2026)",
+      "IMF WEO (2025)",
+      "ICTD/UNU-WIDER via QoG",
+      "V-Dem / Bjørnskov-Rode (QoG 2026)"
+    ]
+  }
+}

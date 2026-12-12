@@ -86,6 +86,7 @@ import {
 } from "../utils/gdpUtils";
 import { formatPm25, getAqiBadgeConfig } from "../utils/airQualityUtils";
 import { SectorPieChart } from "../components/economy/SectorPieChart";
+import { EconomicSystemBars } from "../components/economy/EconomicSystemBars";
 import { LargestCitiesSection } from "../components/cities/LargestCitiesSection";
 import { PoshNeighborhoodsSection } from "../components/neighborhoods/PoshNeighborhoodsSection";
 import { useDocumentTitle } from "../utils/useDocumentTitle";
@@ -2231,6 +2232,14 @@ export default function CountryDetailPage() {
                   {country.gdp?.sectors && (
                     <Box sx={{ pt: 1 }}>
                       <SectorPieChart sectors={country.gdp.sectors} />
+                    </Box>
+                  )}
+
+                  {country.economicSystem && (
+                    <Box sx={{ pt: 1 }}>
+                      <EconomicSystemBars
+                        economicSystem={country.economicSystem}
+                      />
                     </Box>
                   )}
 
