@@ -61,6 +61,7 @@ const MOODYS_SCALE = {
   Caa3: 3,
   Ca: 2,
   C: 1,
+  D: 1,
   WR: 1,
 };
 
@@ -247,25 +248,55 @@ function parseAgencyTable(tableHtml, scoreFn) {
   return result;
 }
 
+function findSectionTable(html, headingPattern, label) {
+  const sections = html.split(/<section[^>]*>/i);
+  for (const sec of sections) {
+    const headingMatch = sec.match(/<h[23][^>]*>([\s\S]*?)<\/h[23]>/i);
+    if (!headingMatch) continue;
+    const headingText = cleanString(headingMatch[1])
+      .replace(/&amp;/gi, "&")
+      .replace(/&#39;|&apos;/gi, "'");
+    if (headingPattern.test(headingText)) {
+      const tableMatch = sec.match(/<table[^>]*>[\s\S]*?<\/table>/i);
+      if (tableMatch) {
+        return tableMatch[0];
+      }
+    }
+  }
+  throw new Error(
+    `Could not find Wikipedia ratings table for ${label} (heading mismatch)`,
+  );
+}
+
 async function updateRatings() {
   console.log("Fetching sovereign credit ratings from Wikipedia...");
   const html = await fetchHTML(WIKI_API_URL);
 
-  const tables = html.match(/<table[^>]*>[\s\S]*?<\/table>/gi) || [];
-  if (tables.length < 3) {
+  console.log("Parsing Standard & Poor's ratings...");
+  const spTable = findSectionTable(
+    html,
+    /standard\s*&\s*poor|s&p/i,
+    "Standard & Poor's",
+  );
+  const spRatings = parseAgencyTable(spTable, getSpFitchScore);
+
+  console.log("Parsing Fitch ratings...");
+  const fitchTable = findSectionTable(html, /^fitch\b/i, "Fitch");
+  const fitchRatings = parseAgencyTable(fitchTable, getSpFitchScore);
+
+  console.log("Parsing Moody's ratings...");
+  const moodysTable = findSectionTable(html, /^moody'?s\b/i, "Moody's");
+  const moodysRatings = parseAgencyTable(moodysTable, getMoodysScore);
+
+  if (
+    Object.keys(spRatings).length === 0 ||
+    Object.keys(fitchRatings).length === 0 ||
+    Object.keys(moodysRatings).length === 0
+  ) {
     throw new Error(
-      `Expected at least 3 tables for S&P, Fitch, Moody's, found ${tables.length}`,
+      `Unexpected empty rating table (S&P: ${Object.keys(spRatings).length}, Fitch: ${Object.keys(fitchRatings).length}, Moody's: ${Object.keys(moodysRatings).length})`,
     );
   }
-
-  console.log("Parsing S&P ratings (Table 0)...");
-  const spRatings = parseAgencyTable(tables[0], getSpFitchScore);
-
-  console.log("Parsing Fitch ratings (Table 1)...");
-  const fitchRatings = parseAgencyTable(tables[1], getSpFitchScore);
-
-  console.log("Parsing Moody's ratings (Table 2)...");
-  const moodysRatings = parseAgencyTable(tables[2], getMoodysScore);
 
   const allCodes = new Set([
     ...Object.keys(spRatings),

@@ -1,66 +1,94 @@
 {
   "AD": {
-    "moodys": {
-      "rating": "A-",
-      "outlook": "Stable",
-      "date": "18 September 2026",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "A-",
       "outlook": "Stable",
       "date": "10 May 2024",
       "grade": "investment",
       "score": 15
     },
-    "averageScore": 15,
+    "moodys": {
+      "rating": "Baa1",
+      "outlook": "Positive",
+      "date": "23 January 2026",
+      "grade": "investment",
+      "score": 14
+    },
+    "fitch": {
+      "rating": "A-",
+      "outlook": "Stable",
+      "date": "18 September 2026",
+      "grade": "investment",
+      "score": 15
+    },
+    "averageScore": 14.7,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "AE": {
-    "moodys": {
-      "rating": "AA-",
-      "outlook": "Stable",
-      "date": "11 November 2020",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "AA",
       "outlook": "Stable",
       "date": "2 July 2007",
       "grade": "investment",
       "score": 19
     },
-    "averageScore": 19,
+    "moodys": {
+      "rating": "Aa2",
+      "outlook": "Stable",
+      "date": "21 March 2023",
+      "grade": "investment",
+      "score": 19
+    },
+    "fitch": {
+      "rating": "AA-",
+      "outlook": "Stable",
+      "date": "13 November 2026",
+      "grade": "investment",
+      "score": 18
+    },
+    "averageScore": 18.7,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "AL": {
-    "fitch": {
+    "sp": {
       "rating": "BB",
       "outlook": "Stable",
       "date": "21 March 2025",
       "grade": "speculative",
       "score": 10
     },
-    "averageScore": 10,
+    "moodys": {
+      "rating": "Ba3",
+      "outlook": "Stable",
+      "date": "19 October 2024",
+      "grade": "speculative",
+      "score": 9
+    },
+    "averageScore": 9.5,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "AM": {
-    "moodys": {
-      "rating": "BB-",
-      "outlook": "Positive",
-      "date": "10 July 2026",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BB-",
       "outlook": "Stable",
       "date": "25 August 2023",
+      "grade": "speculative",
+      "score": 9
+    },
+    "moodys": {
+      "rating": "Ba3",
+      "outlook": "Stable",
+      "date": "22 June 2023",
+      "grade": "speculative",
+      "score": 9
+    },
+    "fitch": {
+      "rating": "BB-",
+      "outlook": "Positive",
+      "date": "4 December 2026",
       "grade": "speculative",
       "score": 9
     },
@@ -69,17 +97,24 @@
     "isInvestmentGrade": false
   },
   "AO": {
-    "moodys": {
+    "sp": {
       "rating": "B-",
       "outlook": "Stable",
-      "date": "8 May 2026",
-      "grade": "unrated",
-      "score": 0
+      "date": "4 February 2022",
+      "grade": "speculative",
+      "score": 6
+    },
+    "moodys": {
+      "rating": "B3",
+      "outlook": "Positive",
+      "date": "24 October 2023",
+      "grade": "speculative",
+      "score": 6
     },
     "fitch": {
       "rating": "B-",
       "outlook": "Stable",
-      "date": "4 February 2022",
+      "date": "6 November 2026",
       "grade": "speculative",
       "score": 6
     },
@@ -88,17 +123,24 @@
     "isInvestmentGrade": false
   },
   "AR": {
-    "moodys": {
+    "sp": {
       "rating": "B-",
       "outlook": "Stable",
-      "date": "5 May 2026",
-      "grade": "unrated",
-      "score": 0
+      "date": "10 June 2026",
+      "grade": "speculative",
+      "score": 6
+    },
+    "moodys": {
+      "rating": "B3",
+      "outlook": "Positive",
+      "date": "21 July 2026",
+      "grade": "speculative",
+      "score": 6
     },
     "fitch": {
       "rating": "B-",
       "outlook": "Stable",
-      "date": "10 June 2026",
+      "date": "5 May 2026",
       "grade": "speculative",
       "score": 6
     },
@@ -107,36 +149,50 @@
     "isInvestmentGrade": false
   },
   "AT": {
-    "moodys": {
-      "rating": "AA",
-      "outlook": "Stable",
-      "date": "5 December 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "AA+",
       "outlook": "Stable",
       "date": "13 January 2012",
       "grade": "investment",
       "score": 20
     },
-    "averageScore": 20,
+    "moodys": {
+      "rating": "Aa1",
+      "outlook": "Stable",
+      "date": "24 February 2023",
+      "grade": "investment",
+      "score": 20
+    },
+    "fitch": {
+      "rating": "AA",
+      "outlook": "Stable",
+      "date": "4 December 2026",
+      "grade": "investment",
+      "score": 19
+    },
+    "averageScore": 19.7,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "AU": {
-    "moodys": {
+    "sp": {
       "rating": "AAA",
       "outlook": "Stable",
-      "date": "9 October 2026",
-      "grade": "unrated",
-      "score": 0
+      "date": "16 February 2003",
+      "grade": "investment",
+      "score": 21
+    },
+    "moodys": {
+      "rating": "Aaa",
+      "outlook": "Stable",
+      "date": "28 June 2022",
+      "grade": "investment",
+      "score": 21
     },
     "fitch": {
       "rating": "AAA",
       "outlook": "Stable",
-      "date": "16 February 2003",
+      "date": "9 October 2026",
       "grade": "investment",
       "score": 21
     },
@@ -145,114 +201,149 @@
     "isInvestmentGrade": true
   },
   "AW": {
-    "moodys": {
-      "rating": "BBB",
-      "outlook": "Positive",
-      "date": "3 March 2026",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BBB+",
       "outlook": "Stable",
       "date": "24 March 2025",
       "grade": "investment",
       "score": 14
     },
-    "averageScore": 14,
+    "fitch": {
+      "rating": "BBB",
+      "outlook": "Positive",
+      "date": "3 March 2026",
+      "grade": "investment",
+      "score": 13
+    },
+    "averageScore": 13.5,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "AZ": {
-    "moodys": {
-      "rating": "BBB-",
-      "outlook": "Stable",
-      "date": "13 June 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BB+",
       "outlook": "Positive",
       "date": "29 January 2016",
       "grade": "speculative",
       "score": 11
     },
-    "averageScore": 11,
+    "moodys": {
+      "rating": "Ba1",
+      "outlook": "Stable",
+      "date": "5 August 2022",
+      "grade": "speculative",
+      "score": 11
+    },
+    "fitch": {
+      "rating": "BBB-",
+      "outlook": "Stable",
+      "date": "4 December 2026",
+      "grade": "investment",
+      "score": 12
+    },
+    "averageScore": 11.3,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "BA": {
-    "fitch": {
+    "sp": {
       "rating": "B+",
       "outlook": "Stable",
       "date": "4 August 2023",
       "grade": "speculative",
       "score": 8
     },
-    "averageScore": 8,
+    "moodys": {
+      "rating": "B3",
+      "outlook": "Stable",
+      "date": "22 July 2022",
+      "grade": "speculative",
+      "score": 6
+    },
+    "averageScore": 7,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "BB": {
-    "moodys": {
-      "rating": "B+",
-      "outlook": "Positive",
-      "date": "9 October 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "B+",
       "outlook": "Stable",
       "date": "24 October 2025",
       "grade": "speculative",
       "score": 8
     },
-    "averageScore": 8,
+    "moodys": {
+      "rating": "B3",
+      "outlook": "Stable",
+      "date": "3 August 2023",
+      "grade": "speculative",
+      "score": 6
+    },
+    "fitch": {
+      "rating": "B+",
+      "outlook": "Positive",
+      "date": "5 October 2026",
+      "grade": "speculative",
+      "score": 8
+    },
+    "averageScore": 7.3,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "BD": {
-    "moodys": {
-      "rating": "B+",
-      "outlook": "Stable",
-      "date": "22 May 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "B+",
       "outlook": "Stable",
       "date": "30 July 2024",
       "grade": "speculative",
       "score": 8
     },
-    "averageScore": 8,
+    "moodys": {
+      "rating": "B2",
+      "outlook": "Stable",
+      "date": "16 Sep 2026",
+      "grade": "speculative",
+      "score": 7
+    },
+    "fitch": {
+      "rating": "B+",
+      "outlook": "Negative",
+      "date": "13 May 2026",
+      "grade": "speculative",
+      "score": 8
+    },
+    "averageScore": 7.7,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "BE": {
-    "moodys": {
-      "rating": "A+",
-      "outlook": "Stable",
-      "date": "13 June 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "AA-",
       "outlook": "Stable",
       "date": "24 April 2026",
       "grade": "investment",
       "score": 18
     },
-    "averageScore": 18,
+    "moodys": {
+      "rating": "A1",
+      "outlook": "Stable",
+      "date": "17 April 2026",
+      "grade": "investment",
+      "score": 17
+    },
+    "fitch": {
+      "rating": "A+",
+      "outlook": "Stable",
+      "date": "20 November 2026",
+      "grade": "investment",
+      "score": 17
+    },
+    "averageScore": 17.3,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "BF": {
-    "fitch": {
+    "sp": {
       "rating": "CCC+",
       "outlook": "Stable",
       "date": "26 January 2022",
@@ -264,17 +355,24 @@
     "isInvestmentGrade": false
   },
   "BG": {
-    "moodys": {
+    "sp": {
       "rating": "BBB+",
       "outlook": "Stable",
       "date": "10 July 2025",
-      "grade": "unrated",
-      "score": 0
+      "grade": "investment",
+      "score": 14
+    },
+    "moodys": {
+      "rating": "Baa1",
+      "outlook": "Stable",
+      "date": "3 February 2023",
+      "grade": "investment",
+      "score": 14
     },
     "fitch": {
       "rating": "BBB+",
-      "outlook": "Stable",
-      "date": "10 July 2025",
+      "outlook": "Positive",
+      "date": "25 September 2026",
       "grade": "investment",
       "score": 14
     },
@@ -283,17 +381,24 @@
     "isInvestmentGrade": true
   },
   "BH": {
-    "moodys": {
+    "sp": {
       "rating": "B",
       "outlook": "Stable",
-      "date": "23 February 2026",
-      "grade": "unrated",
-      "score": 0
+      "date": "21 November 2025",
+      "grade": "speculative",
+      "score": 7
+    },
+    "moodys": {
+      "rating": "B2",
+      "outlook": "Stable",
+      "date": "22 April 2022",
+      "grade": "speculative",
+      "score": 7
     },
     "fitch": {
       "rating": "B",
       "outlook": "Stable",
-      "date": "21 November 2025",
+      "date": "23 February 2026",
       "grade": "speculative",
       "score": 7
     },
@@ -302,150 +407,223 @@
     "isInvestmentGrade": false
   },
   "BJ": {
-    "moodys": {
-      "rating": "B+",
-      "outlook": "Positive",
-      "date": "16 January 2026",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BB-",
       "outlook": "Stable",
       "date": "19 April 2024",
       "grade": "speculative",
       "score": 9
     },
-    "averageScore": 9,
+    "moodys": {
+      "rating": "B1",
+      "outlook": "Stable",
+      "date": "18 September 2023",
+      "grade": "speculative",
+      "score": 8
+    },
+    "fitch": {
+      "rating": "B+",
+      "outlook": "Positive",
+      "date": "26 June 2026",
+      "grade": "speculative",
+      "score": 8
+    },
+    "averageScore": 8.3,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "BM": {
-    "fitch": {
+    "sp": {
       "rating": "A+",
       "outlook": "Stable",
       "date": "28 April 2015",
       "grade": "investment",
       "score": 17
     },
-    "averageScore": 17,
+    "moodys": {
+      "rating": "A2",
+      "outlook": "Stable",
+      "date": "21 June 2022",
+      "grade": "investment",
+      "score": 16
+    },
+    "averageScore": 16.5,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "BO": {
-    "moodys": {
-      "rating": "CCC",
-      "outlook": "Stable",
-      "date": "16 January 2026",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "CCC+",
       "outlook": "Stable",
       "date": "23 March 2026",
       "grade": "speculative",
       "score": 5
     },
-    "averageScore": 5,
+    "moodys": {
+      "rating": "Caa1",
+      "outlook": "Negative",
+      "date": "30 June 2023",
+      "grade": "speculative",
+      "score": 5
+    },
+    "fitch": {
+      "rating": "CCC",
+      "outlook": "Stable",
+      "date": "16 January 2026",
+      "grade": "speculative",
+      "score": 4
+    },
+    "averageScore": 4.7,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "BR": {
-    "moodys": {
-      "rating": "BB",
-      "outlook": "Stable",
-      "date": "25 June 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BB",
       "outlook": "Stable",
       "date": "19 December 2023",
       "grade": "speculative",
       "score": 10
     },
-    "averageScore": 10,
+    "moodys": {
+      "rating": "Ba1",
+      "outlook": "Positive",
+      "date": "7 October 2024",
+      "grade": "speculative",
+      "score": 11
+    },
+    "fitch": {
+      "rating": "BB",
+      "outlook": "Stable",
+      "date": "16 June 2026",
+      "grade": "speculative",
+      "score": 10
+    },
+    "averageScore": 10.3,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "BS": {
-    "moodys": {
-      "rating": "BB-",
-      "outlook": "Stable",
-      "date": "9 April 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BB-",
       "outlook": "Stable",
       "date": "26 September 2025",
       "grade": "speculative",
       "score": 9
     },
-    "averageScore": 9,
+    "moodys": {
+      "rating": "B1",
+      "outlook": "Stable",
+      "date": "6 October 2022",
+      "grade": "speculative",
+      "score": 8
+    },
+    "fitch": {
+      "rating": "BB-",
+      "outlook": "Stable",
+      "date": "2 April 2026",
+      "grade": "speculative",
+      "score": 9
+    },
+    "averageScore": 8.7,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "BW": {
-    "fitch": {
+    "sp": {
       "rating": "BBB",
       "outlook": "Negative",
       "date": "12 September 2025",
       "grade": "investment",
       "score": 13
     },
-    "averageScore": 13,
+    "moodys": {
+      "rating": "A3",
+      "outlook": "Stable",
+      "date": "27 October 2023",
+      "grade": "investment",
+      "score": 15
+    },
+    "averageScore": 14,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "BY": {
     "moodys": {
+      "rating": "C",
+      "outlook": "Stable",
+      "date": "2 June 2023",
+      "grade": "default",
+      "score": 1
+    },
+    "fitch": {
       "rating": "D",
       "outlook": "Ratings withdrawn",
       "date": "6 October 2023",
-      "grade": "unrated",
-      "score": 0
-    }
+      "grade": "default",
+      "score": 1
+    },
+    "averageScore": 1,
+    "overallGrade": "default",
+    "isInvestmentGrade": false
   },
   "BZ": {
-    "fitch": {
+    "sp": {
       "rating": "B-",
       "outlook": "Stable",
       "date": "9 November 2021",
       "grade": "speculative",
       "score": 6
     },
-    "averageScore": 6,
+    "moodys": {
+      "rating": "Caa2",
+      "outlook": "Stable",
+      "date": "16 November 2022",
+      "grade": "speculative",
+      "score": 4
+    },
+    "averageScore": 5,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "CA": {
-    "moodys": {
-      "rating": "AA+",
-      "outlook": "Stable",
-      "date": "18 July 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "AAA",
       "outlook": "Stable",
       "date": "29 July 2002",
       "grade": "investment",
       "score": 21
     },
-    "averageScore": 21,
+    "moodys": {
+      "rating": "Aaa",
+      "outlook": "Stable",
+      "date": "3 November 2022",
+      "grade": "investment",
+      "score": 21
+    },
+    "fitch": {
+      "rating": "AA+",
+      "outlook": "Stable",
+      "date": "14 July 2026",
+      "grade": "investment",
+      "score": 20
+    },
+    "averageScore": 20.7,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "CD": {
-    "fitch": {
+    "sp": {
       "rating": "B-",
       "outlook": "Stable",
       "date": "28 January 2022",
+      "grade": "speculative",
+      "score": 6
+    },
+    "moodys": {
+      "rating": "B3",
+      "outlook": "Stable",
+      "date": "11 November 2022",
       "grade": "speculative",
       "score": 6
     },
@@ -454,36 +632,50 @@
     "isInvestmentGrade": false
   },
   "CG": {
-    "moodys": {
-      "rating": "CCC+",
-      "outlook": "Stable",
-      "date": "16 September 2022",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "CCC+",
       "outlook": "Stable",
       "date": "30 October 2024",
       "grade": "speculative",
       "score": 5
     },
-    "averageScore": 5,
+    "moodys": {
+      "rating": "Caa2",
+      "outlook": "Stable",
+      "date": "3 November 2023",
+      "grade": "speculative",
+      "score": 4
+    },
+    "fitch": {
+      "rating": "CCC+",
+      "outlook": "Stable",
+      "date": "14 August 2026",
+      "grade": "speculative",
+      "score": 5
+    },
+    "averageScore": 4.7,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "CH": {
-    "moodys": {
+    "sp": {
       "rating": "AAA",
       "outlook": "Stable",
-      "date": "10 August 1994",
-      "grade": "unrated",
-      "score": 0
+      "date": "1 October 1988",
+      "grade": "investment",
+      "score": 21
+    },
+    "moodys": {
+      "rating": "Aaa",
+      "outlook": "Stable",
+      "date": "17 February 2023",
+      "grade": "investment",
+      "score": 21
     },
     "fitch": {
       "rating": "AAA",
       "outlook": "Stable",
-      "date": "1 October 1988",
+      "date": "27 March 2026",
       "grade": "investment",
       "score": 21
     },
@@ -492,26 +684,33 @@
     "isInvestmentGrade": true
   },
   "CI": {
-    "moodys": {
-      "rating": "BB",
-      "outlook": "Stable",
-      "date": "12 December 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BB",
       "outlook": "Stable",
       "date": "18 October 2024",
       "grade": "speculative",
       "score": 10
     },
-    "averageScore": 10,
+    "moodys": {
+      "rating": "Ba3",
+      "outlook": "Positive",
+      "date": "27 June 2022",
+      "grade": "speculative",
+      "score": 9
+    },
+    "fitch": {
+      "rating": "BB",
+      "outlook": "Stable",
+      "date": "4 December 2026",
+      "grade": "speculative",
+      "score": 10
+    },
+    "averageScore": 9.7,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "CK": {
-    "fitch": {
+    "sp": {
       "rating": "B+",
       "outlook": "Positive",
       "date": "11 November 2020",
@@ -523,112 +722,159 @@
     "isInvestmentGrade": false
   },
   "CL": {
-    "moodys": {
-      "rating": "A-",
-      "outlook": "Stable",
-      "date": "26 September 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "A",
       "outlook": "Stable",
       "date": "24 March 2021",
       "grade": "investment",
       "score": 16
     },
-    "averageScore": 16,
+    "moodys": {
+      "rating": "A2",
+      "outlook": "Stable",
+      "date": "15 September 2022",
+      "grade": "investment",
+      "score": 16
+    },
+    "fitch": {
+      "rating": "A-",
+      "outlook": "Stable",
+      "date": "18 September 2026",
+      "grade": "investment",
+      "score": 15
+    },
+    "averageScore": 15.7,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "CM": {
-    "moodys": {
-      "rating": "B",
-      "outlook": "Negative",
-      "date": "7 November 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "B-",
       "outlook": "Stable",
       "date": "22 March 2024",
       "grade": "speculative",
       "score": 6
     },
-    "averageScore": 6,
+    "moodys": {
+      "rating": "Caa1",
+      "outlook": "Stable",
+      "date": "27 July 2023",
+      "grade": "speculative",
+      "score": 5
+    },
+    "fitch": {
+      "rating": "B-",
+      "outlook": "Stable",
+      "date": "16 October 2026",
+      "grade": "speculative",
+      "score": 6
+    },
+    "averageScore": 5.7,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "CN": {
-    "moodys": {
-      "rating": "A",
-      "outlook": "Stable",
-      "date": "3 April 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "A+",
       "outlook": "Stable",
       "date": "21 September 2017",
       "grade": "investment",
       "score": 17
     },
-    "averageScore": 17,
+    "moodys": {
+      "rating": "A1",
+      "outlook": "Stable",
+      "date": "27 April 2026",
+      "grade": "investment",
+      "score": 17
+    },
+    "fitch": {
+      "rating": "A",
+      "outlook": "Stable",
+      "date": "15 June 2026",
+      "grade": "investment",
+      "score": 16
+    },
+    "averageScore": 16.7,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "CO": {
-    "moodys": {
-      "rating": "BB",
-      "outlook": "Stable",
-      "date": "16 December 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BB",
       "outlook": "Negative",
       "date": "26 June 2025",
       "grade": "speculative",
       "score": 10
     },
-    "averageScore": 10,
+    "moodys": {
+      "rating": "Baa2",
+      "outlook": "Stable",
+      "date": "8 June 2023",
+      "grade": "investment",
+      "score": 13
+    },
+    "fitch": {
+      "rating": "BB",
+      "outlook": "Stable",
+      "date": "16 December 2025",
+      "grade": "speculative",
+      "score": 10
+    },
+    "averageScore": 11,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "CR": {
-    "moodys": {
-      "rating": "BB",
-      "outlook": "Positive",
-      "date": "17 December 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BB",
       "outlook": "Stable",
       "date": "22 October 2025",
       "grade": "speculative",
       "score": 10
     },
+    "moodys": {
+      "rating": "Ba3",
+      "outlook": "Positive",
+      "date": "18 September 2024",
+      "grade": "speculative",
+      "score": 9
+    },
+    "fitch": {
+      "rating": "BB+",
+      "outlook": "Stable",
+      "date": "18 November 2026",
+      "grade": "speculative",
+      "score": 11
+    },
     "averageScore": 10,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
-  "CV": {
+  "CU": {
     "moodys": {
-      "rating": "B",
-      "outlook": "Stable",
-      "date": "13 May 2025",
-      "grade": "unrated",
-      "score": 0
+      "rating": "D",
+      "outlook": "Ratings withdrawn",
+      "date": "18 November 2021",
+      "grade": "default",
+      "score": 1
     },
-    "fitch": {
+    "averageScore": 1,
+    "overallGrade": "default",
+    "isInvestmentGrade": false
+  },
+  "CV": {
+    "sp": {
       "rating": "B",
       "outlook": "Positive",
       "date": "16 August 2024",
+      "grade": "speculative",
+      "score": 7
+    },
+    "fitch": {
+      "rating": "B",
+      "outlook": "Stable",
+      "date": "28 April 2026",
       "grade": "speculative",
       "score": 7
     },
@@ -637,7 +883,7 @@
     "isInvestmentGrade": false
   },
   "CW": {
-    "fitch": {
+    "sp": {
       "rating": "BBB-",
       "outlook": "Stable",
       "date": "22 February 2022",
@@ -649,36 +895,50 @@
     "isInvestmentGrade": true
   },
   "CY": {
-    "moodys": {
-      "rating": "A-",
-      "outlook": "Positive",
-      "date": "21 November 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "A-",
       "outlook": "Positive",
       "date": "20 March 2026",
       "grade": "investment",
       "score": 15
     },
-    "averageScore": 15,
+    "moodys": {
+      "rating": "A3",
+      "outlook": "Stable",
+      "date": "22 November 2024",
+      "grade": "investment",
+      "score": 15
+    },
+    "fitch": {
+      "rating": "A",
+      "outlook": "Stable",
+      "date": "6 November 2026",
+      "grade": "investment",
+      "score": 16
+    },
+    "averageScore": 15.3,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "CZ": {
-    "moodys": {
+    "sp": {
       "rating": "AA-",
       "outlook": "Stable",
-      "date": "6 February 2026",
-      "grade": "unrated",
-      "score": 0
+      "date": "28 March 2025",
+      "grade": "investment",
+      "score": 18
+    },
+    "moodys": {
+      "rating": "Aa3",
+      "outlook": "Stable",
+      "date": "24 November 2023",
+      "grade": "investment",
+      "score": 18
     },
     "fitch": {
       "rating": "AA-",
       "outlook": "Stable",
-      "date": "28 March 2025",
+      "date": "31 July 2026",
       "grade": "investment",
       "score": 18
     },
@@ -687,17 +947,24 @@
     "isInvestmentGrade": true
   },
   "DE": {
-    "moodys": {
+    "sp": {
       "rating": "AAA",
       "outlook": "Stable",
-      "date": "11 July 2025",
-      "grade": "unrated",
-      "score": 0
+      "date": "17 August 1983",
+      "grade": "investment",
+      "score": 21
+    },
+    "moodys": {
+      "rating": "Aaa",
+      "outlook": "Stable",
+      "date": "10 February 2023",
+      "grade": "investment",
+      "score": 21
     },
     "fitch": {
       "rating": "AAA",
       "outlook": "Stable",
-      "date": "17 August 1983",
+      "date": "13 November 2026",
       "grade": "investment",
       "score": 21
     },
@@ -706,17 +973,24 @@
     "isInvestmentGrade": true
   },
   "DK": {
-    "moodys": {
+    "sp": {
       "rating": "AAA",
       "outlook": "Stable",
-      "date": "3 October 2025",
-      "grade": "unrated",
-      "score": 0
+      "date": "6 February 2026",
+      "grade": "investment",
+      "score": 21
+    },
+    "moodys": {
+      "rating": "Aaa",
+      "outlook": "Stable",
+      "date": "11 February 2022",
+      "grade": "investment",
+      "score": 21
     },
     "fitch": {
       "rating": "AAA",
       "outlook": "Stable",
-      "date": "6 February 2026",
+      "date": "27 March 2026",
       "grade": "investment",
       "score": 21
     },
@@ -725,55 +999,76 @@
     "isInvestmentGrade": true
   },
   "DO": {
-    "moodys": {
-      "rating": "BB-",
-      "outlook": "Positive",
-      "date": "7 November 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BB",
       "outlook": "Stable",
       "date": "19 December 2022",
       "grade": "speculative",
       "score": 10
     },
-    "averageScore": 10,
+    "moodys": {
+      "rating": "Ba3",
+      "outlook": "Positive",
+      "date": "10 August 2023",
+      "grade": "speculative",
+      "score": 9
+    },
+    "fitch": {
+      "rating": "BB",
+      "outlook": "Stable",
+      "date": "3 November 2026",
+      "grade": "speculative",
+      "score": 10
+    },
+    "averageScore": 9.7,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "EC": {
-    "moodys": {
-      "rating": "B-",
-      "outlook": "Stable",
-      "date": "25 February 2026",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "B-",
       "outlook": "Stable",
       "date": "1 September 2020",
       "grade": "speculative",
       "score": 6
     },
-    "averageScore": 6,
+    "moodys": {
+      "rating": "Caa3",
+      "outlook": "Stable",
+      "date": "27 February 2023",
+      "grade": "speculative",
+      "score": 3
+    },
+    "fitch": {
+      "rating": "B-",
+      "outlook": "Stable",
+      "date": "25 February 2026",
+      "grade": "speculative",
+      "score": 6
+    },
+    "averageScore": 5,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "EE": {
-    "moodys": {
+    "sp": {
       "rating": "A+",
       "outlook": "Stable",
-      "date": "6 June 2025",
-      "grade": "unrated",
-      "score": 0
+      "date": "31 May 2024",
+      "grade": "investment",
+      "score": 17
+    },
+    "moodys": {
+      "rating": "A1",
+      "outlook": "Stable",
+      "date": "29 April 2022",
+      "grade": "investment",
+      "score": 17
     },
     "fitch": {
       "rating": "A+",
       "outlook": "Stable",
-      "date": "31 May 2024",
+      "date": "5 June 2026",
       "grade": "investment",
       "score": 17
     },
@@ -782,86 +1077,121 @@
     "isInvestmentGrade": true
   },
   "EG": {
-    "moodys": {
-      "rating": "B",
-      "outlook": "Stable",
-      "date": "10 October 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "B",
       "outlook": "Stable",
       "date": "10 October 2025",
       "grade": "speculative",
       "score": 7
     },
-    "averageScore": 7,
+    "moodys": {
+      "rating": "Caa1",
+      "outlook": "Negative",
+      "date": "18 January 2024",
+      "grade": "speculative",
+      "score": 5
+    },
+    "fitch": {
+      "rating": "B",
+      "outlook": "Stable",
+      "date": "8 October 2026",
+      "grade": "speculative",
+      "score": 7
+    },
+    "averageScore": 6.3,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "ES": {
-    "moodys": {
-      "rating": "A",
-      "outlook": "Stable",
-      "date": "26 September 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "A+",
       "outlook": "Stable",
       "date": "12 September 2025",
       "grade": "investment",
       "score": 17
     },
-    "averageScore": 17,
+    "moodys": {
+      "rating": "A3",
+      "outlook": "Positive",
+      "date": "27 September 2025",
+      "grade": "investment",
+      "score": 15
+    },
+    "fitch": {
+      "rating": "A",
+      "outlook": "Stable",
+      "date": "13 March 2026",
+      "grade": "investment",
+      "score": 16
+    },
+    "averageScore": 16,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "ET": {
-    "moodys": {
-      "rating": "D",
-      "outlook": "Stable",
-      "date": "16 October 2026",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "D",
       "outlook": "Stable",
       "date": "15 December 2023",
       "grade": "default",
       "score": 1
     },
-    "averageScore": 1,
-    "overallGrade": "default",
+    "moodys": {
+      "rating": "Caa3",
+      "outlook": "Stable",
+      "date": "15 September 2023",
+      "grade": "speculative",
+      "score": 3
+    },
+    "fitch": {
+      "rating": "D",
+      "outlook": "Stable",
+      "date": "16 October 2026",
+      "grade": "default",
+      "score": 1
+    },
+    "averageScore": 1.7,
+    "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "FI": {
-    "moodys": {
-      "rating": "AA",
-      "outlook": "Stable",
-      "date": "25 July 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "AA+",
       "outlook": "Stable",
       "date": "10 October 2014",
       "grade": "investment",
       "score": 20
     },
-    "averageScore": 20,
+    "moodys": {
+      "rating": "Aa1",
+      "outlook": "Stable",
+      "date": "29 July 2022",
+      "grade": "investment",
+      "score": 20
+    },
+    "fitch": {
+      "rating": "AA",
+      "outlook": "Stable",
+      "date": "17 July 2026",
+      "grade": "investment",
+      "score": 19
+    },
+    "averageScore": 19.7,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "FJ": {
-    "fitch": {
+    "sp": {
       "rating": "B+",
       "outlook": "Stable",
       "date": "22 September 2021",
+      "grade": "speculative",
+      "score": 8
+    },
+    "moodys": {
+      "rating": "B1",
+      "outlook": "Stable",
+      "date": "7 October 2022",
       "grade": "speculative",
       "score": 8
     },
@@ -870,7 +1200,7 @@
     "isInvestmentGrade": false
   },
   "FK": {
-    "fitch": {
+    "sp": {
       "rating": "A+",
       "outlook": "Stable",
       "date": "22 September 2021",
@@ -882,64 +1212,95 @@
     "isInvestmentGrade": true
   },
   "FR": {
-    "moodys": {
-      "rating": "A+",
-      "outlook": "Negative",
-      "date": "30 October 2026",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "A+",
       "outlook": "Negative",
       "date": "17 October 2025",
       "grade": "investment",
       "score": 17
     },
-    "averageScore": 17,
+    "moodys": {
+      "rating": "Aa3",
+      "outlook": "Stable",
+      "date": "14 December 2024",
+      "grade": "investment",
+      "score": 18
+    },
+    "fitch": {
+      "rating": "A+",
+      "outlook": "Negative",
+      "date": "30 October 2026",
+      "grade": "investment",
+      "score": 17
+    },
+    "averageScore": 17.3,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "GA": {
     "moodys": {
-      "rating": "CCC-",
-      "outlook": "Stable",
-      "date": "19 December 2025",
-      "grade": "unrated",
-      "score": 0
-    }
-  },
-  "GB": {
-    "moodys": {
-      "rating": "AA-",
-      "outlook": "Stable",
-      "date": "22 March 2024",
-      "grade": "unrated",
-      "score": 0
+      "rating": "Caa1",
+      "outlook": "Negative",
+      "date": "12 September 2023",
+      "grade": "speculative",
+      "score": 5
     },
     "fitch": {
+      "rating": "CCC-",
+      "outlook": "Stable",
+      "date": "20 November 2026",
+      "grade": "speculative",
+      "score": 3
+    },
+    "averageScore": 4,
+    "overallGrade": "speculative",
+    "isInvestmentGrade": false
+  },
+  "GB": {
+    "sp": {
       "rating": "AA",
       "outlook": "Stable",
       "date": "27 June 2016",
       "grade": "investment",
       "score": 19
     },
-    "averageScore": 19,
+    "moodys": {
+      "rating": "Aa3",
+      "outlook": "Stable",
+      "date": "20 October 2023",
+      "grade": "investment",
+      "score": 18
+    },
+    "fitch": {
+      "rating": "AA-",
+      "outlook": "Stable",
+      "date": "14 August 2026",
+      "grade": "investment",
+      "score": 18
+    },
+    "averageScore": 18.3,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "GE": {
-    "moodys": {
-      "rating": "BB",
-      "outlook": "Stable",
-      "date": "21 November 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BB",
       "outlook": "Stable",
       "date": "11 October 2019",
+      "grade": "speculative",
+      "score": 10
+    },
+    "moodys": {
+      "rating": "Ba2",
+      "outlook": "Negative",
+      "date": "28 April 2022",
+      "grade": "speculative",
+      "score": 10
+    },
+    "fitch": {
+      "rating": "BB",
+      "outlook": "Positive",
+      "date": "30 October 2026",
       "grade": "speculative",
       "score": 10
     },
@@ -948,7 +1309,7 @@
     "isInvestmentGrade": false
   },
   "GG": {
-    "fitch": {
+    "sp": {
       "rating": "A+",
       "outlook": "Stable",
       "date": "13 January 2023",
@@ -960,26 +1321,33 @@
     "isInvestmentGrade": true
   },
   "GH": {
-    "moodys": {
-      "rating": "B-",
-      "outlook": "Stable",
-      "date": "16 June 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "B-",
       "outlook": "Stable",
       "date": "7 November 2025",
       "grade": "speculative",
       "score": 6
     },
-    "averageScore": 6,
+    "moodys": {
+      "rating": "Caa3",
+      "outlook": "Stable",
+      "date": "9 June 2023",
+      "grade": "speculative",
+      "score": 3
+    },
+    "fitch": {
+      "rating": "B",
+      "outlook": "Positive",
+      "date": "8 May 2026",
+      "grade": "speculative",
+      "score": 7
+    },
+    "averageScore": 5.3,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "GN": {
-    "fitch": {
+    "sp": {
       "rating": "B+",
       "outlook": "Stable",
       "date": "18 September 2025",
@@ -991,36 +1359,50 @@
     "isInvestmentGrade": false
   },
   "GR": {
-    "moodys": {
-      "rating": "BBB",
-      "outlook": "Stable",
-      "date": "14 November 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BBB",
       "outlook": "Stable",
       "date": "18 April 2025",
       "grade": "investment",
       "score": 13
     },
-    "averageScore": 13,
+    "moodys": {
+      "rating": "Baa3",
+      "outlook": "Positive",
+      "date": "18 September 2026",
+      "grade": "investment",
+      "score": 12
+    },
+    "fitch": {
+      "rating": "BBB",
+      "outlook": "Stable",
+      "date": "6 November 2026",
+      "grade": "investment",
+      "score": 13
+    },
+    "averageScore": 12.7,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "GT": {
-    "moodys": {
+    "sp": {
       "rating": "BB+",
       "outlook": "Stable",
-      "date": "14 October 2025",
-      "grade": "unrated",
-      "score": 0
+      "date": "23 May 2025",
+      "grade": "speculative",
+      "score": 11
+    },
+    "moodys": {
+      "rating": "Ba1",
+      "outlook": "Stable",
+      "date": "15 June 2022",
+      "grade": "speculative",
+      "score": 11
     },
     "fitch": {
       "rating": "BB+",
       "outlook": "Stable",
-      "date": "23 May 2025",
+      "date": "11 September 2026",
       "grade": "speculative",
       "score": 11
     },
@@ -1029,86 +1411,121 @@
     "isInvestmentGrade": false
   },
   "HK": {
-    "moodys": {
-      "rating": "AA-",
-      "outlook": "Stable",
-      "date": "23 May 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "AA+",
       "outlook": "Stable",
       "date": "22 September 2017",
       "grade": "investment",
       "score": 20
     },
-    "averageScore": 20,
+    "moodys": {
+      "rating": "Aa3",
+      "outlook": "Negative",
+      "date": "6 December 2023",
+      "grade": "investment",
+      "score": 18
+    },
+    "fitch": {
+      "rating": "AA-",
+      "outlook": "Stable",
+      "date": "12 May 2026",
+      "grade": "investment",
+      "score": 18
+    },
+    "averageScore": 18.7,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "HN": {
-    "fitch": {
+    "sp": {
       "rating": "BB-",
       "outlook": "Negative",
       "date": "19 July 2017",
       "grade": "speculative",
       "score": 9
     },
-    "averageScore": 9,
+    "moodys": {
+      "rating": "B1",
+      "outlook": "Stable",
+      "date": "3 October 2023",
+      "grade": "speculative",
+      "score": 8
+    },
+    "averageScore": 8.5,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "HR": {
-    "moodys": {
-      "rating": "A-",
-      "outlook": "Stable",
-      "date": "6 March 2026",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "A",
       "outlook": "Stable",
       "date": "14 March 2026",
       "grade": "investment",
       "score": 16
     },
-    "averageScore": 16,
+    "moodys": {
+      "rating": "A3",
+      "outlook": "Stable",
+      "date": "7 November 2024",
+      "grade": "investment",
+      "score": 15
+    },
+    "fitch": {
+      "rating": "A-",
+      "outlook": "Stable",
+      "date": "31 July 2026",
+      "grade": "investment",
+      "score": 15
+    },
+    "averageScore": 15.3,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "HU": {
-    "moodys": {
-      "rating": "BBB",
-      "outlook": "Negative",
-      "date": "5 December 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BBB-",
       "outlook": "Negative",
       "date": "11 April 2025",
       "grade": "investment",
       "score": 12
     },
+    "moodys": {
+      "rating": "Ba1",
+      "outlook": "Negative",
+      "date": "30 December 2025",
+      "grade": "speculative",
+      "score": 11
+    },
+    "fitch": {
+      "rating": "BBB",
+      "outlook": "Stable",
+      "date": "4 December 2026",
+      "grade": "investment",
+      "score": 13
+    },
     "averageScore": 12,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "ID": {
-    "moodys": {
-      "rating": "BBB",
-      "outlook": "Negative",
-      "date": "4 March 2026",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BBB",
       "outlook": "Stable",
       "date": "31 May 2019",
+      "grade": "investment",
+      "score": 13
+    },
+    "moodys": {
+      "rating": "Baa2",
+      "outlook": "Negative",
+      "date": "5 February 2026",
+      "grade": "investment",
+      "score": 13
+    },
+    "fitch": {
+      "rating": "BBB",
+      "outlook": "Negative",
+      "date": "4 March 2026",
       "grade": "investment",
       "score": 13
     },
@@ -1117,121 +1534,175 @@
     "isInvestmentGrade": true
   },
   "IE": {
-    "moodys": {
-      "rating": "AA",
-      "outlook": "Stable",
-      "date": "7 November 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "AA+",
       "outlook": "Stable",
       "date": "20 March 2026",
       "grade": "investment",
       "score": 20
     },
-    "averageScore": 20,
+    "moodys": {
+      "rating": "Aa3",
+      "outlook": "Stable",
+      "date": "21 April 2023",
+      "grade": "investment",
+      "score": 18
+    },
+    "fitch": {
+      "rating": "AA",
+      "outlook": "Stable",
+      "date": "23 October 2026",
+      "grade": "investment",
+      "score": 19
+    },
+    "averageScore": 19,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "IL": {
-    "moodys": {
-      "rating": "A",
-      "outlook": "Negative",
-      "date": "31 March 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "A",
       "outlook": "Stable",
       "date": "1 October 2024",
       "grade": "investment",
       "score": 16
     },
-    "averageScore": 16,
+    "moodys": {
+      "rating": "Baa1",
+      "outlook": "Negative",
+      "date": "27 September 2024",
+      "grade": "investment",
+      "score": 14
+    },
+    "fitch": {
+      "rating": "A",
+      "outlook": "Negative",
+      "date": "27 March 2026",
+      "grade": "investment",
+      "score": 16
+    },
+    "averageScore": 15.3,
+    "overallGrade": "investment",
+    "isInvestmentGrade": true
+  },
+  "IM": {
+    "moodys": {
+      "rating": "Aa3",
+      "outlook": "Stable",
+      "date": "27 October 2023",
+      "grade": "investment",
+      "score": 18
+    },
+    "averageScore": 18,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "IN": {
-    "moodys": {
-      "rating": "BBB-",
-      "outlook": "Stable",
-      "date": "25 August 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BBB",
       "outlook": "Stable",
       "date": "14 August 2025",
       "grade": "investment",
       "score": 13
     },
-    "averageScore": 13,
+    "moodys": {
+      "rating": "Baa3",
+      "outlook": "Stable",
+      "date": "18 August 2023",
+      "grade": "investment",
+      "score": 12
+    },
+    "fitch": {
+      "rating": "BBB-",
+      "outlook": "Stable",
+      "date": "11 August 2026",
+      "grade": "investment",
+      "score": 12
+    },
+    "averageScore": 12.3,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "IQ": {
-    "moodys": {
-      "rating": "B-",
-      "outlook": "Stable",
-      "date": "24 November 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "B-",
       "outlook": "Stable",
       "date": "3 September 2015",
       "grade": "speculative",
       "score": 6
     },
-    "averageScore": 6,
+    "moodys": {
+      "rating": "Caa1",
+      "outlook": "Stable",
+      "date": "24 November 2023",
+      "grade": "speculative",
+      "score": 5
+    },
+    "fitch": {
+      "rating": "B-",
+      "outlook": "Stable",
+      "date": "9 November 2026",
+      "grade": "speculative",
+      "score": 6
+    },
+    "averageScore": 5.7,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "IS": {
-    "moodys": {
-      "rating": "D",
-      "outlook": "Ratings withdrawn",
-      "date": "6 February 2026",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "A+",
       "outlook": "Positive",
       "date": "6 March 2026",
       "grade": "investment",
       "score": 17
     },
-    "averageScore": 17,
-    "overallGrade": "investment",
-    "isInvestmentGrade": true
-  },
-  "IT": {
     "moodys": {
-      "rating": "BBB+",
+      "rating": "A1",
       "outlook": "Stable",
-      "date": "19 September 2025",
-      "grade": "unrated",
-      "score": 0
+      "date": "19 September 2024",
+      "grade": "investment",
+      "score": 17
     },
     "fitch": {
+      "rating": "D",
+      "outlook": "Ratings withdrawn",
+      "date": "6 February 2026",
+      "grade": "default",
+      "score": 1
+    },
+    "averageScore": 11.7,
+    "overallGrade": "speculative",
+    "isInvestmentGrade": false
+  },
+  "IT": {
+    "sp": {
       "rating": "BBB+",
       "outlook": "Stable",
       "date": "11 April 2025",
       "grade": "investment",
       "score": 14
     },
-    "averageScore": 14,
+    "moodys": {
+      "rating": "Baa2",
+      "outlook": "Stable",
+      "date": "21 November 2025",
+      "grade": "investment",
+      "score": 13
+    },
+    "fitch": {
+      "rating": "BBB+",
+      "outlook": "Stable",
+      "date": "11 September 2026",
+      "grade": "investment",
+      "score": 14
+    },
+    "averageScore": 13.7,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "JE": {
-    "fitch": {
+    "sp": {
       "rating": "AA-",
       "outlook": "Stable",
       "date": "16 January 2021",
@@ -1243,36 +1714,24 @@
     "isInvestmentGrade": true
   },
   "JM": {
-    "moodys": {
-      "rating": "BB-",
-      "outlook": "Stable",
-      "date": "5 February 2026",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BB",
       "outlook": "Stable",
       "date": "25 September 2025",
       "grade": "speculative",
       "score": 10
     },
-    "averageScore": 10,
-    "overallGrade": "speculative",
-    "isInvestmentGrade": false
-  },
-  "JO": {
     "moodys": {
-      "rating": "BB-",
-      "outlook": "Stable",
-      "date": "7 May 2025",
-      "grade": "unrated",
-      "score": 0
+      "rating": "B1",
+      "outlook": "Positive",
+      "date": "18 October 2023",
+      "grade": "speculative",
+      "score": 8
     },
     "fitch": {
       "rating": "BB-",
       "outlook": "Stable",
-      "date": "6 September 2024",
+      "date": "5 February 2026",
       "grade": "speculative",
       "score": 9
     },
@@ -1280,37 +1739,103 @@
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
-  "JP": {
-    "moodys": {
-      "rating": "A",
+  "JO": {
+    "sp": {
+      "rating": "BB-",
       "outlook": "Stable",
-      "date": "19 January 2026",
-      "grade": "unrated",
-      "score": 0
+      "date": "6 September 2024",
+      "grade": "speculative",
+      "score": 9
+    },
+    "moodys": {
+      "rating": "B1",
+      "outlook": "Positive",
+      "date": "17 November 2022",
+      "grade": "speculative",
+      "score": 8
     },
     "fitch": {
+      "rating": "BB-",
+      "outlook": "Stable",
+      "date": "4 May 2026",
+      "grade": "speculative",
+      "score": 9
+    },
+    "averageScore": 8.7,
+    "overallGrade": "speculative",
+    "isInvestmentGrade": false
+  },
+  "JP": {
+    "sp": {
       "rating": "A+",
       "outlook": "Stable",
       "date": "16 September 2015",
       "grade": "investment",
       "score": 17
     },
-    "averageScore": 17,
+    "moodys": {
+      "rating": "A1",
+      "outlook": "Stable",
+      "date": "8 November 2023",
+      "grade": "investment",
+      "score": 17
+    },
+    "fitch": {
+      "rating": "A",
+      "outlook": "Stable",
+      "date": "19 January 2026",
+      "grade": "investment",
+      "score": 16
+    },
+    "averageScore": 16.7,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "KE": {
+    "sp": {
+      "rating": "B",
+      "outlook": "Stable",
+      "date": "22 August 2025",
+      "grade": "speculative",
+      "score": 7
+    },
     "moodys": {
+      "rating": "B3",
+      "outlook": "Negative",
+      "date": "28 July 2023",
+      "grade": "speculative",
+      "score": 6
+    },
+    "fitch": {
       "rating": "B-",
       "outlook": "Stable",
-      "date": "23 January 2026",
-      "grade": "unrated",
-      "score": 0
+      "date": "17 July 2026",
+      "grade": "speculative",
+      "score": 6
+    },
+    "averageScore": 6.3,
+    "overallGrade": "speculative",
+    "isInvestmentGrade": false
+  },
+  "KG": {
+    "sp": {
+      "rating": "B+",
+      "outlook": "Stable",
+      "date": "28 March 2025",
+      "grade": "speculative",
+      "score": 8
+    },
+    "moodys": {
+      "rating": "B3",
+      "outlook": "Negative",
+      "date": "17 October 2022",
+      "grade": "speculative",
+      "score": 6
     },
     "fitch": {
       "rating": "B",
       "outlook": "Stable",
-      "date": "22 August 2025",
+      "date": "20 April 2026",
       "grade": "speculative",
       "score": 7
     },
@@ -1318,56 +1843,75 @@
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
-  "KG": {
+  "KH": {
     "moodys": {
-      "rating": "B",
-      "outlook": "Stable",
-      "date": "24 April 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
-      "rating": "B+",
-      "outlook": "Stable",
-      "date": "28 March 2025",
+      "rating": "B2",
+      "outlook": "Negative",
+      "date": "15 November 2022",
       "grade": "speculative",
-      "score": 8
+      "score": 7
     },
-    "averageScore": 8,
+    "averageScore": 7,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "KR": {
-    "moodys": {
-      "rating": "AA-",
-      "outlook": "Stable",
-      "date": "6 September 2012",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "AA",
       "outlook": "Stable",
       "date": "8 August 2016",
       "grade": "investment",
       "score": 19
     },
-    "averageScore": 19,
-    "overallGrade": "investment",
-    "isInvestmentGrade": true
-  },
-  "KW": {
     "moodys": {
-      "rating": "AA-",
+      "rating": "Aa2",
       "outlook": "Stable",
-      "date": "5 September 2025",
-      "grade": "unrated",
-      "score": 0
+      "date": "21 April 2022",
+      "grade": "investment",
+      "score": 19
     },
     "fitch": {
       "rating": "AA-",
       "outlook": "Stable",
+      "date": "30 January 2026",
+      "grade": "investment",
+      "score": 18
+    },
+    "averageScore": 18.7,
+    "overallGrade": "investment",
+    "isInvestmentGrade": true
+  },
+  "KW": {
+    "sp": {
+      "rating": "AA-",
+      "outlook": "Stable",
       "date": "21 November 2025",
+      "grade": "investment",
+      "score": 18
+    },
+    "moodys": {
+      "rating": "A1",
+      "outlook": "Stable",
+      "date": "26 May 2022",
+      "grade": "investment",
+      "score": 17
+    },
+    "fitch": {
+      "rating": "AA-",
+      "outlook": "Stable",
+      "date": "7 August 2026",
+      "grade": "investment",
+      "score": 18
+    },
+    "averageScore": 17.7,
+    "overallGrade": "investment",
+    "isInvestmentGrade": true
+  },
+  "KY": {
+    "moodys": {
+      "rating": "Aa3",
+      "outlook": "Stable",
+      "date": "8 June 2023",
       "grade": "investment",
       "score": 18
     },
@@ -1376,36 +1920,43 @@
     "isInvestmentGrade": true
   },
   "KZ": {
-    "moodys": {
-      "rating": "BBB",
-      "outlook": "Stable",
-      "date": "15 July 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BBB",
       "outlook": "Positive",
       "date": "21 August 2026",
       "grade": "investment",
       "score": 13
     },
-    "averageScore": 13,
+    "moodys": {
+      "rating": "Baa1",
+      "outlook": "Positive",
+      "date": "9 September 2024",
+      "grade": "investment",
+      "score": 14
+    },
+    "fitch": {
+      "rating": "BBB",
+      "outlook": "Stable",
+      "date": "19 June 2026",
+      "grade": "investment",
+      "score": 13
+    },
+    "averageScore": 13.3,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "LA": {
-    "moodys": {
-      "rating": "CCC+",
-      "outlook": "Stable",
-      "date": "21 October 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "CCC+",
       "outlook": "Positive",
       "date": "23 October 2025",
+      "grade": "speculative",
+      "score": 5
+    },
+    "fitch": {
+      "rating": "CCC+",
+      "outlook": "Stable",
+      "date": "2 October 2026",
       "grade": "speculative",
       "score": 5
     },
@@ -1414,17 +1965,24 @@
     "isInvestmentGrade": false
   },
   "LB": {
-    "moodys": {
-      "rating": "D",
-      "outlook": "Ratings withdrawn",
-      "date": "23 July 2023",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "D",
       "outlook": "Stable",
       "date": "11 March 2020",
+      "grade": "default",
+      "score": 1
+    },
+    "moodys": {
+      "rating": "C",
+      "outlook": "Stable",
+      "date": "13 December 2023",
+      "grade": "default",
+      "score": 1
+    },
+    "fitch": {
+      "rating": "D",
+      "outlook": "Ratings withdrawn",
+      "date": "23 July 2023",
       "grade": "default",
       "score": 1
     },
@@ -1433,7 +1991,7 @@
     "isInvestmentGrade": false
   },
   "LI": {
-    "fitch": {
+    "sp": {
       "rating": "AAA",
       "outlook": "Stable",
       "date": "2 December 1996",
@@ -1445,64 +2003,88 @@
     "isInvestmentGrade": true
   },
   "LK": {
-    "moodys": {
-      "rating": "B-",
-      "outlook": "Stable",
-      "date": "22 September 2026",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "B-",
       "outlook": "Stable",
       "date": "27 November 2026",
       "grade": "speculative",
       "score": 6
     },
-    "averageScore": 6,
+    "moodys": {
+      "rating": "Caa1",
+      "outlook": "Positive",
+      "date": "23 December 2024",
+      "grade": "speculative",
+      "score": 5
+    },
+    "fitch": {
+      "rating": "B-",
+      "outlook": "Stable",
+      "date": "22 September 2026",
+      "grade": "speculative",
+      "score": 6
+    },
+    "averageScore": 5.7,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "LS": {
-    "moodys": {
+    "fitch": {
       "rating": "B",
       "outlook": "Stable",
-      "date": "9 June 2025",
-      "grade": "unrated",
-      "score": 0
-    }
+      "date": "4 June 2026",
+      "grade": "speculative",
+      "score": 7
+    },
+    "averageScore": 7,
+    "overallGrade": "speculative",
+    "isInvestmentGrade": false
   },
   "LT": {
-    "moodys": {
-      "rating": "A",
-      "outlook": "Stable",
-      "date": "24 October 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "A",
       "outlook": "Stable",
       "date": "31 May 2024",
       "grade": "investment",
       "score": 16
     },
-    "averageScore": 16,
+    "moodys": {
+      "rating": "A2",
+      "outlook": "Stable",
+      "date": "29 April 2022",
+      "grade": "investment",
+      "score": 16
+    },
+    "fitch": {
+      "rating": "A+",
+      "outlook": "Stable",
+      "date": "23 October 2026",
+      "grade": "investment",
+      "score": 17
+    },
+    "averageScore": 16.3,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "LU": {
-    "moodys": {
+    "sp": {
       "rating": "AAA",
       "outlook": "Stable",
-      "date": "31 October 2025",
-      "grade": "unrated",
-      "score": 0
+      "date": "28 April 1994",
+      "grade": "investment",
+      "score": 21
+    },
+    "moodys": {
+      "rating": "Aaa",
+      "outlook": "Stable",
+      "date": "17 March 2023",
+      "grade": "investment",
+      "score": 21
     },
     "fitch": {
       "rating": "AAA",
       "outlook": "Stable",
-      "date": "28 April 1994",
+      "date": "23 October 2026",
       "grade": "investment",
       "score": 21
     },
@@ -1511,67 +2093,76 @@
     "isInvestmentGrade": true
   },
   "LV": {
-    "moodys": {
-      "rating": "A-",
-      "outlook": "Stable",
-      "date": "7 November 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "A",
       "outlook": "Stable",
       "date": "31 May 2024",
       "grade": "investment",
       "score": 16
     },
-    "averageScore": 16,
+    "moodys": {
+      "rating": "A3",
+      "outlook": "Stable",
+      "date": "29 April 2022",
+      "grade": "investment",
+      "score": 15
+    },
+    "fitch": {
+      "rating": "A-",
+      "outlook": "Stable",
+      "date": "16 October 2026",
+      "grade": "investment",
+      "score": 15
+    },
+    "averageScore": 15.3,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "MA": {
-    "moodys": {
-      "rating": "BB+",
-      "outlook": "Stable",
-      "date": "17 September 2026",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BBB-",
       "outlook": "Stable",
       "date": "26 September 2025",
       "grade": "investment",
       "score": 12
     },
-    "averageScore": 12,
-    "overallGrade": "investment",
-    "isInvestmentGrade": true
-  },
-  "MD": {
     "moodys": {
-      "rating": "B+",
-      "outlook": "Stable",
-      "date": "27 February 2026",
-      "grade": "unrated",
-      "score": 0
+      "rating": "Ba1",
+      "outlook": "Positive",
+      "date": "6 March 2026",
+      "grade": "speculative",
+      "score": 11
     },
     "fitch": {
+      "rating": "BB+",
+      "outlook": "Stable",
+      "date": "17 September 2026",
+      "grade": "speculative",
+      "score": 11
+    },
+    "averageScore": 11.3,
+    "overallGrade": "speculative",
+    "isInvestmentGrade": false
+  },
+  "MD": {
+    "sp": {
       "rating": "BB-",
       "outlook": "Stable",
       "date": "10 October 2025",
       "grade": "speculative",
       "score": 9
     },
-    "averageScore": 9,
-    "overallGrade": "speculative",
-    "isInvestmentGrade": false
-  },
-  "ME": {
+    "moodys": {
+      "rating": "B2",
+      "outlook": "Stable",
+      "date": "3 April 2026",
+      "grade": "speculative",
+      "score": 7
+    },
     "fitch": {
       "rating": "B+",
       "outlook": "Stable",
-      "date": "30 August 2024",
+      "date": "21 August 2026",
       "grade": "speculative",
       "score": 8
     },
@@ -1579,8 +2170,27 @@
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
+  "ME": {
+    "sp": {
+      "rating": "B+",
+      "outlook": "Stable",
+      "date": "30 August 2024",
+      "grade": "speculative",
+      "score": 8
+    },
+    "moodys": {
+      "rating": "Ba3",
+      "outlook": "Stable",
+      "date": "27 September 2024",
+      "grade": "speculative",
+      "score": 9
+    },
+    "averageScore": 8.5,
+    "overallGrade": "speculative",
+    "isInvestmentGrade": false
+  },
   "MG": {
-    "fitch": {
+    "sp": {
       "rating": "B-",
       "outlook": "Negative",
       "date": "11 April 2022",
@@ -1592,54 +2202,83 @@
     "isInvestmentGrade": false
   },
   "MK": {
-    "moodys": {
-      "rating": "BB+",
-      "outlook": "Stable",
-      "date": "19 September 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BB-",
       "outlook": "Stable",
       "date": "24 May 2013",
       "grade": "speculative",
       "score": 9
     },
-    "averageScore": 9,
+    "fitch": {
+      "rating": "BB+",
+      "outlook": "Stable",
+      "date": "11 September 2026",
+      "grade": "speculative",
+      "score": 11
+    },
+    "averageScore": 10,
+    "overallGrade": "speculative",
+    "isInvestmentGrade": false
+  },
+  "ML": {
+    "moodys": {
+      "rating": "Caa2",
+      "outlook": "Stable",
+      "date": "9 September 2022",
+      "grade": "speculative",
+      "score": 4
+    },
+    "averageScore": 4,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "MN": {
-    "moodys": {
-      "rating": "B+",
-      "outlook": "Stable",
-      "date": "1 September 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BB-",
       "outlook": "Stable",
       "date": "30 October 2025",
       "grade": "speculative",
       "score": 9
     },
-    "averageScore": 9,
+    "moodys": {
+      "rating": "B3",
+      "outlook": "Stable",
+      "date": "14 February 2023",
+      "grade": "speculative",
+      "score": 6
+    },
+    "fitch": {
+      "rating": "B+",
+      "outlook": "Stable",
+      "date": "19 August 2026",
+      "grade": "speculative",
+      "score": 8
+    },
+    "averageScore": 7.7,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "MO": {
     "moodys": {
+      "rating": "Aa3",
+      "outlook": "Negative",
+      "date": "6 December 2022",
+      "grade": "investment",
+      "score": 18
+    },
+    "fitch": {
       "rating": "AA",
       "outlook": "Stable",
       "date": "11 February 2026",
-      "grade": "unrated",
-      "score": 0
-    }
+      "grade": "investment",
+      "score": 19
+    },
+    "averageScore": 18.5,
+    "overallGrade": "investment",
+    "isInvestmentGrade": true
   },
   "MS": {
-    "fitch": {
+    "sp": {
       "rating": "BBB-",
       "outlook": "Stable",
       "date": "2 September 2011",
@@ -1651,29 +2290,43 @@
     "isInvestmentGrade": true
   },
   "MT": {
-    "moodys": {
-      "rating": "A+",
-      "outlook": "Stable",
-      "date": "5 September 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "A-",
       "outlook": "Stable",
       "date": "14 October 2016",
       "grade": "investment",
       "score": 15
     },
-    "averageScore": 15,
+    "moodys": {
+      "rating": "A2",
+      "outlook": "Stable",
+      "date": "18 November 2022",
+      "grade": "investment",
+      "score": 16
+    },
+    "fitch": {
+      "rating": "A+",
+      "outlook": "Stable",
+      "date": "21 August 2026",
+      "grade": "investment",
+      "score": 17
+    },
+    "averageScore": 16,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "MU": {
-    "fitch": {
+    "sp": {
       "rating": "BBB-",
       "outlook": "Stable",
       "date": "21 July 2023",
+      "grade": "investment",
+      "score": 12
+    },
+    "moodys": {
+      "rating": "Baa3",
+      "outlook": "Stable",
+      "date": "28 July 2022",
       "grade": "investment",
       "score": 12
     },
@@ -1683,129 +2336,191 @@
   },
   "MV": {
     "moodys": {
-      "rating": "CC",
+      "rating": "Caa2",
       "outlook": "Stable",
-      "date": "12 June 2025",
-      "grade": "unrated",
-      "score": 0
-    }
-  },
-  "MX": {
-    "moodys": {
-      "rating": "BBB-",
-      "outlook": "Stable",
-      "date": "16 April 2025",
-      "grade": "unrated",
-      "score": 0
+      "date": "11 September 2024",
+      "grade": "speculative",
+      "score": 4
     },
     "fitch": {
+      "rating": "CCC-",
+      "outlook": "Stable",
+      "date": "3 June 2026",
+      "grade": "speculative",
+      "score": 3
+    },
+    "averageScore": 3.5,
+    "overallGrade": "speculative",
+    "isInvestmentGrade": false
+  },
+  "MX": {
+    "sp": {
       "rating": "BBB",
       "outlook": "Stable",
       "date": "26 March 2020",
       "grade": "investment",
       "score": 13
     },
-    "averageScore": 13,
+    "moodys": {
+      "rating": "Baa2",
+      "outlook": "Stable",
+      "date": "8 July 2022",
+      "grade": "investment",
+      "score": 13
+    },
+    "fitch": {
+      "rating": "BBB-",
+      "outlook": "Stable",
+      "date": "10 April 2026",
+      "grade": "investment",
+      "score": 12
+    },
+    "averageScore": 12.7,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "MY": {
-    "moodys": {
-      "rating": "BBB+",
-      "outlook": "Stable",
-      "date": "8 December 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "A-",
       "outlook": "Stable",
       "date": "19 September 2025",
       "grade": "investment",
       "score": 15
     },
-    "averageScore": 15,
+    "moodys": {
+      "rating": "A3",
+      "outlook": "Stable",
+      "date": "14 April 2023",
+      "grade": "investment",
+      "score": 15
+    },
+    "fitch": {
+      "rating": "BBB+",
+      "outlook": "Positive",
+      "date": "1 December 2026",
+      "grade": "investment",
+      "score": 14
+    },
+    "averageScore": 14.7,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "MZ": {
-    "moodys": {
-      "rating": "CCC",
-      "outlook": "Stable",
-      "date": "30 January 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "CCC+",
       "outlook": "Negative",
       "date": "22 November 2019",
       "grade": "speculative",
       "score": 5
     },
-    "averageScore": 5,
+    "moodys": {
+      "rating": "Caa2",
+      "outlook": "Stable",
+      "date": "22 September 2023",
+      "grade": "speculative",
+      "score": 4
+    },
+    "fitch": {
+      "rating": "CC",
+      "outlook": "Stable",
+      "date": "24 July 2026",
+      "grade": "speculative",
+      "score": 2
+    },
+    "averageScore": 3.7,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "NA": {
     "moodys": {
-      "rating": "BB-",
+      "rating": "B1",
       "outlook": "Stable",
-      "date": "21 November 2025",
-      "grade": "unrated",
-      "score": 0
-    }
-  },
-  "NG": {
-    "moodys": {
-      "rating": "B",
-      "outlook": "Positive",
-      "date": "9 October 2026",
-      "grade": "unrated",
-      "score": 0
+      "date": "5 April 2022",
+      "grade": "speculative",
+      "score": 8
     },
     "fitch": {
+      "rating": "BB-",
+      "outlook": "Stable",
+      "date": "13 November 2026",
+      "grade": "speculative",
+      "score": 9
+    },
+    "averageScore": 8.5,
+    "overallGrade": "speculative",
+    "isInvestmentGrade": false
+  },
+  "NG": {
+    "sp": {
       "rating": "B-",
       "outlook": "Positive",
       "date": "26 March 2020",
       "grade": "speculative",
       "score": 6
     },
+    "moodys": {
+      "rating": "Caa1",
+      "outlook": "Positive",
+      "date": "8 December 2023",
+      "grade": "speculative",
+      "score": 5
+    },
+    "fitch": {
+      "rating": "B",
+      "outlook": "Positive",
+      "date": "9 October 2026",
+      "grade": "speculative",
+      "score": 7
+    },
     "averageScore": 6,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "NI": {
-    "moodys": {
-      "rating": "B",
-      "outlook": "Stable",
-      "date": "23 May 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "B+",
       "outlook": "Stable",
       "date": "23 October 2024",
       "grade": "speculative",
       "score": 8
     },
-    "averageScore": 8,
+    "moodys": {
+      "rating": "B3",
+      "outlook": "Stable",
+      "date": "30 March 2022",
+      "grade": "speculative",
+      "score": 6
+    },
+    "fitch": {
+      "rating": "B",
+      "outlook": "Stable",
+      "date": "7 May 2026",
+      "grade": "speculative",
+      "score": 7
+    },
+    "averageScore": 7,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "NL": {
-    "moodys": {
+    "sp": {
       "rating": "AAA",
       "outlook": "Stable",
-      "date": "16 January 2026",
-      "grade": "unrated",
-      "score": 0
+      "date": "20 November 2015",
+      "grade": "investment",
+      "score": 21
+    },
+    "moodys": {
+      "rating": "Aaa",
+      "outlook": "Stable",
+      "date": "27 January 2023",
+      "grade": "investment",
+      "score": 21
     },
     "fitch": {
       "rating": "AAA",
       "outlook": "Stable",
-      "date": "20 November 2015",
+      "date": "10 July 2026",
       "grade": "investment",
       "score": 21
     },
@@ -1814,17 +2529,24 @@
     "isInvestmentGrade": true
   },
   "NO": {
-    "moodys": {
+    "sp": {
       "rating": "AAA",
       "outlook": "Stable",
-      "date": "13 March 1995",
-      "grade": "unrated",
-      "score": 0
+      "date": "9 July 1975",
+      "grade": "investment",
+      "score": 21
+    },
+    "moodys": {
+      "rating": "Aaa",
+      "outlook": "Stable",
+      "date": "6 May 2022",
+      "grade": "investment",
+      "score": 21
     },
     "fitch": {
       "rating": "AAA",
       "outlook": "Stable",
-      "date": "9 July 1975",
+      "date": "12 June 2026",
       "grade": "investment",
       "score": 21
     },
@@ -1833,45 +2555,62 @@
     "isInvestmentGrade": true
   },
   "NP": {
-    "moodys": {
+    "fitch": {
       "rating": "BB-",
       "outlook": "Stable",
-      "date": "18 November 2025",
-      "grade": "unrated",
-      "score": 0
-    }
+      "date": "12 November 2026",
+      "grade": "speculative",
+      "score": 9
+    },
+    "averageScore": 9,
+    "overallGrade": "speculative",
+    "isInvestmentGrade": false
   },
   "NZ": {
-    "moodys": {
-      "rating": "AA+",
-      "outlook": "Stable",
-      "date": "17 August 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "AA+",
       "outlook": "Stable",
       "date": "21 February 2021",
       "grade": "investment",
       "score": 20
     },
-    "averageScore": 20,
+    "moodys": {
+      "rating": "Aaa",
+      "outlook": "Stable",
+      "date": "21 April 2022",
+      "grade": "investment",
+      "score": 21
+    },
+    "fitch": {
+      "rating": "AA+",
+      "outlook": "Negative",
+      "date": "20 March 2026",
+      "grade": "investment",
+      "score": 20
+    },
+    "averageScore": 20.3,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "OM": {
-    "moodys": {
-      "rating": "BBB-",
-      "outlook": "Stable",
-      "date": "8 December 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BBB-",
       "outlook": "Stable",
       "date": "27 September 2024",
+      "grade": "investment",
+      "score": 12
+    },
+    "moodys": {
+      "rating": "Baa3",
+      "outlook": "Stable",
+      "date": "7 December 2023",
+      "grade": "investment",
+      "score": 12
+    },
+    "fitch": {
+      "rating": "BBB-",
+      "outlook": "Positive",
+      "date": "4 December 2026",
       "grade": "investment",
       "score": 12
     },
@@ -1880,181 +2619,251 @@
     "isInvestmentGrade": true
   },
   "PA": {
-    "moodys": {
-      "rating": "BB+",
-      "outlook": "Stable",
-      "date": "28 March 2024",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BBB-",
       "outlook": "Stable",
       "date": "26 November 2024",
       "grade": "investment",
       "score": 12
     },
-    "averageScore": 12,
-    "overallGrade": "investment",
-    "isInvestmentGrade": true
-  },
-  "PE": {
     "moodys": {
-      "rating": "BBB",
+      "rating": "Baa3",
       "outlook": "Stable",
-      "date": "20 October 2022",
-      "grade": "unrated",
-      "score": 0
+      "date": "31 October 2023",
+      "grade": "investment",
+      "score": 12
     },
     "fitch": {
+      "rating": "BB+",
+      "outlook": "Stable",
+      "date": "4 December 2026",
+      "grade": "speculative",
+      "score": 11
+    },
+    "averageScore": 11.7,
+    "overallGrade": "speculative",
+    "isInvestmentGrade": false
+  },
+  "PE": {
+    "sp": {
       "rating": "BBB-",
       "outlook": "Stable",
       "date": "25 April 2024",
       "grade": "investment",
       "score": 12
     },
-    "averageScore": 12,
+    "moodys": {
+      "rating": "Baa1",
+      "outlook": "Negative",
+      "date": "31 January 2023",
+      "grade": "investment",
+      "score": 14
+    },
+    "fitch": {
+      "rating": "BBB",
+      "outlook": "Stable",
+      "date": "22 October 2026",
+      "grade": "investment",
+      "score": 13
+    },
+    "averageScore": 13,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "PG": {
-    "fitch": {
+    "sp": {
       "rating": "B-",
       "outlook": "Stable",
       "date": "29 April 2020",
       "grade": "speculative",
       "score": 6
     },
-    "averageScore": 6,
+    "moodys": {
+      "rating": "B2",
+      "outlook": "Stable",
+      "date": "10 November 2022",
+      "grade": "speculative",
+      "score": 7
+    },
+    "averageScore": 6.5,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "PH": {
-    "moodys": {
-      "rating": "BBB",
-      "outlook": "Stable",
-      "date": "22 May 2023",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BBB+",
       "outlook": "Positive",
       "date": "30 April 2019",
       "grade": "investment",
       "score": 14
     },
-    "averageScore": 14,
+    "moodys": {
+      "rating": "Baa2",
+      "outlook": "Stable",
+      "date": "15 September 2022",
+      "grade": "investment",
+      "score": 13
+    },
+    "fitch": {
+      "rating": "BBB",
+      "outlook": "Negative",
+      "date": "20 April 2026",
+      "grade": "investment",
+      "score": 13
+    },
+    "averageScore": 13.3,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "PK": {
-    "moodys": {
-      "rating": "B-",
-      "outlook": "Stable",
-      "date": "15 April 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "B-",
       "outlook": "Stable",
       "date": "24 July 2025",
       "grade": "speculative",
       "score": 6
     },
-    "averageScore": 6,
+    "moodys": {
+      "rating": "Caa1",
+      "outlook": "Positive",
+      "date": "13 August 2025",
+      "grade": "speculative",
+      "score": 5
+    },
+    "fitch": {
+      "rating": "B-",
+      "outlook": "Stable",
+      "date": "13 April 2026",
+      "grade": "speculative",
+      "score": 6
+    },
+    "averageScore": 5.7,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "PL": {
-    "moodys": {
-      "rating": "A-",
-      "outlook": "Negative",
-      "date": "5 September 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "A-",
       "outlook": "Stable",
       "date": "12 October 2018",
       "grade": "investment",
       "score": 15
     },
-    "averageScore": 15,
+    "moodys": {
+      "rating": "A2",
+      "outlook": "Stable",
+      "date": "29 April 2022",
+      "grade": "investment",
+      "score": 16
+    },
+    "fitch": {
+      "rating": "A-",
+      "outlook": "Negative",
+      "date": "21 August 2026",
+      "grade": "investment",
+      "score": 15
+    },
+    "averageScore": 15.3,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "PT": {
-    "moodys": {
-      "rating": "A",
-      "outlook": "Stable",
-      "date": "12 September 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "A+",
       "outlook": "Stable",
       "date": "29 August 2025",
       "grade": "investment",
       "score": 17
     },
-    "averageScore": 17,
+    "moodys": {
+      "rating": "A3",
+      "outlook": "Stable",
+      "date": "17 November 2023",
+      "grade": "investment",
+      "score": 15
+    },
+    "fitch": {
+      "rating": "A+",
+      "outlook": "Stable",
+      "date": "4 September 2026",
+      "grade": "investment",
+      "score": 17
+    },
+    "averageScore": 16.3,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "PY": {
-    "moodys": {
-      "rating": "BB+",
-      "outlook": "Positive",
-      "date": "6 October 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BBB-",
       "outlook": "Stable",
       "date": "17 December 2025",
       "grade": "investment",
       "score": 12
     },
-    "averageScore": 12,
-    "overallGrade": "investment",
-    "isInvestmentGrade": true
-  },
-  "QA": {
     "moodys": {
-      "rating": "AA",
+      "rating": "Baa3",
       "outlook": "Stable",
-      "date": "20 March 2024",
-      "grade": "unrated",
-      "score": 0
+      "date": "26 July 2024",
+      "grade": "investment",
+      "score": 12
     },
     "fitch": {
+      "rating": "BB+",
+      "outlook": "Negative",
+      "date": "11 November 2026",
+      "grade": "speculative",
+      "score": 11
+    },
+    "averageScore": 11.7,
+    "overallGrade": "speculative",
+    "isInvestmentGrade": false
+  },
+  "QA": {
+    "sp": {
       "rating": "AA",
       "outlook": "Stable",
       "date": "4 November 2022",
       "grade": "investment",
       "score": 19
     },
-    "averageScore": 19,
+    "moodys": {
+      "rating": "Aa3",
+      "outlook": "Positive",
+      "date": "2 November 2022",
+      "grade": "investment",
+      "score": 18
+    },
+    "fitch": {
+      "rating": "AA",
+      "outlook": "Negative",
+      "date": "4 September 2026",
+      "grade": "investment",
+      "score": 19
+    },
+    "averageScore": 18.7,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "RO": {
-    "moodys": {
+    "sp": {
       "rating": "BBB-",
       "outlook": "Negative",
-      "date": "17 December 2024",
-      "grade": "unrated",
-      "score": 0
+      "date": "16 May 2014",
+      "grade": "investment",
+      "score": 12
+    },
+    "moodys": {
+      "rating": "Baa3",
+      "outlook": "Stable",
+      "date": "3 November 2023",
+      "grade": "investment",
+      "score": 12
     },
     "fitch": {
       "rating": "BBB-",
       "outlook": "Negative",
-      "date": "16 May 2014",
+      "date": "31 July 2026",
       "grade": "investment",
       "score": 12
     },
@@ -2063,92 +2872,133 @@
     "isInvestmentGrade": true
   },
   "RS": {
-    "moodys": {
-      "rating": "BB+",
-      "outlook": "Positive",
-      "date": "9 August 2024",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BBB-",
       "outlook": "Stable",
       "date": "4 October 2024",
       "grade": "investment",
       "score": 12
     },
-    "averageScore": 12,
-    "overallGrade": "investment",
-    "isInvestmentGrade": true
+    "moodys": {
+      "rating": "Ba2",
+      "outlook": "Stable",
+      "date": "8 September 2023",
+      "grade": "speculative",
+      "score": 10
+    },
+    "fitch": {
+      "rating": "BB+",
+      "outlook": "Positive",
+      "date": "20 November 2026",
+      "grade": "speculative",
+      "score": 11
+    },
+    "averageScore": 11,
+    "overallGrade": "speculative",
+    "isInvestmentGrade": false
   },
   "RU": {
     "moodys": {
       "rating": "D",
       "outlook": "Ratings withdrawn",
-      "date": "25 March 2022",
-      "grade": "unrated",
-      "score": 0
-    }
-  },
-  "RW": {
-    "moodys": {
-      "rating": "B+",
-      "outlook": "Negative",
-      "date": "4 April 2025",
-      "grade": "unrated",
-      "score": 0
+      "date": "6 March 2022",
+      "grade": "default",
+      "score": 1
     },
     "fitch": {
+      "rating": "D",
+      "outlook": "Ratings withdrawn",
+      "date": "25 March 2022",
+      "grade": "default",
+      "score": 1
+    },
+    "averageScore": 1,
+    "overallGrade": "default",
+    "isInvestmentGrade": false
+  },
+  "RW": {
+    "sp": {
       "rating": "B+",
       "outlook": "Stable",
       "date": "9 August 2019",
       "grade": "speculative",
       "score": 8
     },
-    "averageScore": 8,
+    "moodys": {
+      "rating": "B2",
+      "outlook": "Stable",
+      "date": "8 September 2023",
+      "grade": "speculative",
+      "score": 7
+    },
+    "fitch": {
+      "rating": "B+",
+      "outlook": "Stable",
+      "date": "11 September 2026",
+      "grade": "speculative",
+      "score": 8
+    },
+    "averageScore": 7.7,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "SA": {
-    "moodys": {
-      "rating": "A+",
-      "outlook": "Stable",
-      "date": "5 April 2023",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "A+",
       "outlook": "Stable",
       "date": "14 March 2025",
       "grade": "investment",
       "score": 17
     },
-    "averageScore": 17,
+    "moodys": {
+      "rating": "Aa3",
+      "outlook": "Stable",
+      "date": "22 November 2024",
+      "grade": "investment",
+      "score": 18
+    },
+    "fitch": {
+      "rating": "A+",
+      "outlook": "Stable",
+      "date": "10 July 2026",
+      "grade": "investment",
+      "score": 17
+    },
+    "averageScore": 17.3,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "SC": {
-    "moodys": {
+    "fitch": {
       "rating": "BB",
       "outlook": "Stable",
-      "date": "5 September 2025",
-      "grade": "unrated",
-      "score": 0
-    }
+      "date": "3 September 2026",
+      "grade": "speculative",
+      "score": 10
+    },
+    "averageScore": 10,
+    "overallGrade": "speculative",
+    "isInvestmentGrade": false
   },
   "SE": {
-    "moodys": {
+    "sp": {
       "rating": "AAA",
       "outlook": "Stable",
-      "date": "8 March 2004",
-      "grade": "unrated",
-      "score": 0
+      "date": "16 February 2004",
+      "grade": "investment",
+      "score": 21
+    },
+    "moodys": {
+      "rating": "Aaa",
+      "outlook": "Stable",
+      "date": "25 March 2022",
+      "grade": "investment",
+      "score": 21
     },
     "fitch": {
       "rating": "AAA",
       "outlook": "Stable",
-      "date": "16 February 2004",
+      "date": "20 March 2026",
       "grade": "investment",
       "score": 21
     },
@@ -2157,17 +3007,24 @@
     "isInvestmentGrade": true
   },
   "SG": {
-    "moodys": {
+    "sp": {
       "rating": "AAA",
       "outlook": "Stable",
-      "date": "14 May 2003",
-      "grade": "unrated",
-      "score": 0
+      "date": "6 March 1995",
+      "grade": "investment",
+      "score": 21
+    },
+    "moodys": {
+      "rating": "Aaa",
+      "outlook": "Stable",
+      "date": "17 May 2022",
+      "grade": "investment",
+      "score": 21
     },
     "fitch": {
       "rating": "AAA",
       "outlook": "Stable",
-      "date": "6 March 1995",
+      "date": "2 April 2026",
       "grade": "investment",
       "score": 21
     },
@@ -2176,7 +3033,7 @@
     "isInvestmentGrade": true
   },
   "SH": {
-    "fitch": {
+    "sp": {
       "rating": "BBB-",
       "outlook": "Stable",
       "date": "31 March 2023",
@@ -2188,105 +3045,152 @@
     "isInvestmentGrade": true
   },
   "SI": {
-    "moodys": {
-      "rating": "A+",
-      "outlook": "Stable",
-      "date": "3 October 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "AA",
       "outlook": "Stable",
       "date": "6 June 2025",
       "grade": "investment",
       "score": 19
     },
-    "averageScore": 19,
+    "moodys": {
+      "rating": "A2",
+      "outlook": "Stable",
+      "date": "27 February 2026",
+      "grade": "investment",
+      "score": 16
+    },
+    "fitch": {
+      "rating": "A+",
+      "outlook": "Stable",
+      "date": "11 September 2026",
+      "grade": "investment",
+      "score": 17
+    },
+    "averageScore": 17.3,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "SK": {
-    "moodys": {
-      "rating": "A-",
-      "outlook": "Stable",
-      "date": "6 December 2024",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "A",
       "outlook": "Negative",
       "date": "24 April 2026",
       "grade": "investment",
       "score": 16
     },
-    "averageScore": 16,
+    "moodys": {
+      "rating": "A3",
+      "outlook": "Stable",
+      "date": "13 December 2024",
+      "grade": "investment",
+      "score": 15
+    },
+    "fitch": {
+      "rating": "A-",
+      "outlook": "Stable",
+      "date": "30 October 2026",
+      "grade": "investment",
+      "score": 15
+    },
+    "averageScore": 15.3,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "SM": {
-    "moodys": {
-      "rating": "BBB-",
-      "outlook": "Positive",
-      "date": "12 December 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BBB+",
       "outlook": "Stable",
       "date": "1 August 2025",
       "grade": "investment",
       "score": 14
     },
-    "averageScore": 14,
+    "fitch": {
+      "rating": "BBB",
+      "outlook": "Stable",
+      "date": "12 June 2026",
+      "grade": "investment",
+      "score": 13
+    },
+    "averageScore": 13.5,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "SN": {
-    "fitch": {
+    "sp": {
       "rating": "CCC+",
       "outlook": "Stable",
       "date": "14 November 2025",
       "grade": "speculative",
       "score": 5
     },
-    "averageScore": 5,
+    "moodys": {
+      "rating": "Ba3",
+      "outlook": "Stable",
+      "date": "18 March 2022",
+      "grade": "speculative",
+      "score": 9
+    },
+    "averageScore": 7,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "SR": {
-    "moodys": {
-      "rating": "D",
-      "outlook": "Ratings withdrawn",
-      "date": "25 January 2022",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "CCC+",
       "outlook": "Stable",
       "date": "6 December 2023",
       "grade": "speculative",
       "score": 5
     },
-    "averageScore": 5,
+    "moodys": {
+      "rating": "Caa3",
+      "outlook": "Stable",
+      "date": "17 February 2023",
+      "grade": "speculative",
+      "score": 3
+    },
+    "fitch": {
+      "rating": "D",
+      "outlook": "Ratings withdrawn",
+      "date": "25 January 2022",
+      "grade": "default",
+      "score": 1
+    },
+    "averageScore": 3,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "SV": {
-    "moodys": {
+    "sp": {
       "rating": "B-",
       "outlook": "Stable",
-      "date": "30 April 2025",
-      "grade": "unrated",
-      "score": 0
+      "date": "7 November 2023",
+      "grade": "speculative",
+      "score": 6
+    },
+    "moodys": {
+      "rating": "B3",
+      "outlook": "Stable",
+      "date": "26 November 2024",
+      "grade": "speculative",
+      "score": 6
     },
     "fitch": {
       "rating": "B-",
       "outlook": "Stable",
-      "date": "7 November 2023",
+      "date": "23 April 2026",
+      "grade": "speculative",
+      "score": 6
+    },
+    "averageScore": 6,
+    "overallGrade": "speculative",
+    "isInvestmentGrade": false
+  },
+  "SZ": {
+    "moodys": {
+      "rating": "B3",
+      "outlook": "Positive",
+      "date": "1 December 2023",
       "grade": "speculative",
       "score": 6
     },
@@ -2295,7 +3199,7 @@
     "isInvestmentGrade": false
   },
   "TC": {
-    "fitch": {
+    "sp": {
       "rating": "A-",
       "outlook": "Stable",
       "date": "26 February 2025",
@@ -2307,7 +3211,7 @@
     "isInvestmentGrade": true
   },
   "TD": {
-    "fitch": {
+    "sp": {
       "rating": "B-",
       "outlook": "Stable",
       "date": "28 October 2024",
@@ -2319,7 +3223,7 @@
     "isInvestmentGrade": false
   },
   "TG": {
-    "fitch": {
+    "sp": {
       "rating": "B+",
       "outlook": "Stable",
       "date": "18 April 2025",
@@ -2331,17 +3235,24 @@
     "isInvestmentGrade": false
   },
   "TH": {
-    "moodys": {
-      "rating": "BBB+",
-      "outlook": "Negative",
-      "date": "24 September 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BBB+",
       "outlook": "Stable",
       "date": "26 August 2004",
+      "grade": "investment",
+      "score": 14
+    },
+    "moodys": {
+      "rating": "Baa1",
+      "outlook": "Stable",
+      "date": "7 April 2022",
+      "grade": "investment",
+      "score": 14
+    },
+    "fitch": {
+      "rating": "BBB+",
+      "outlook": "Negative",
+      "date": "18 September 2026",
       "grade": "investment",
       "score": 14
     },
@@ -2350,47 +3261,29 @@
     "isInvestmentGrade": true
   },
   "TJ": {
-    "fitch": {
+    "sp": {
       "rating": "B",
       "outlook": "Stable",
       "date": "16 August 2024",
       "grade": "speculative",
       "score": 7
     },
-    "averageScore": 7,
+    "moodys": {
+      "rating": "B3",
+      "outlook": "Stable",
+      "date": "12 October 2023",
+      "grade": "speculative",
+      "score": 6
+    },
+    "averageScore": 6.5,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "TM": {
-    "moodys": {
-      "rating": "BB-",
-      "outlook": "Stable",
-      "date": "2 August 2024",
-      "grade": "unrated",
-      "score": 0
-    }
-  },
-  "TN": {
-    "moodys": {
-      "rating": "B-",
-      "outlook": "Stable",
-      "date": "12 September 2025",
-      "grade": "unrated",
-      "score": 0
-    }
-  },
-  "TR": {
-    "moodys": {
-      "rating": "BB-",
-      "outlook": "Stable",
-      "date": "6 September 2024",
-      "grade": "unrated",
-      "score": 0
-    },
     "fitch": {
       "rating": "BB-",
       "outlook": "Stable",
-      "date": "1 November 2024",
+      "date": "22 July 2026",
       "grade": "speculative",
       "score": 9
     },
@@ -2398,96 +3291,179 @@
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
-  "TT": {
+  "TN": {
+    "moodys": {
+      "rating": "Caa1",
+      "outlook": "Stable",
+      "date": "28 February 2025",
+      "grade": "speculative",
+      "score": 5
+    },
     "fitch": {
+      "rating": "B-",
+      "outlook": "Stable",
+      "date": "8 September 2026",
+      "grade": "speculative",
+      "score": 6
+    },
+    "averageScore": 5.5,
+    "overallGrade": "speculative",
+    "isInvestmentGrade": false
+  },
+  "TR": {
+    "sp": {
+      "rating": "BB-",
+      "outlook": "Stable",
+      "date": "1 November 2024",
+      "grade": "speculative",
+      "score": 9
+    },
+    "moodys": {
+      "rating": "B1",
+      "outlook": "Positive",
+      "date": "19 July 2024",
+      "grade": "speculative",
+      "score": 8
+    },
+    "fitch": {
+      "rating": "BB-",
+      "outlook": "Stable",
+      "date": "17 July 2026",
+      "grade": "speculative",
+      "score": 9
+    },
+    "averageScore": 8.7,
+    "overallGrade": "speculative",
+    "isInvestmentGrade": false
+  },
+  "TT": {
+    "sp": {
       "rating": "BBB-",
       "outlook": "Negative",
       "date": "26 March 2020",
       "grade": "investment",
       "score": 12
     },
-    "averageScore": 12,
-    "overallGrade": "investment",
-    "isInvestmentGrade": true
+    "moodys": {
+      "rating": "Ba2",
+      "outlook": "Positive",
+      "date": "10 July 2023",
+      "grade": "speculative",
+      "score": 10
+    },
+    "averageScore": 11,
+    "overallGrade": "speculative",
+    "isInvestmentGrade": false
   },
   "TW": {
-    "moodys": {
-      "rating": "AA",
-      "outlook": "Stable",
-      "date": "10 September 2021",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "AA+",
       "outlook": "Stable",
       "date": "29 April 2022",
       "grade": "investment",
       "score": 20
     },
-    "averageScore": 20,
+    "moodys": {
+      "rating": "Aa3",
+      "outlook": "Stable",
+      "date": "22 September 2022",
+      "grade": "investment",
+      "score": 18
+    },
+    "fitch": {
+      "rating": "AA",
+      "outlook": "Stable",
+      "date": "28 July 2026",
+      "grade": "investment",
+      "score": 19
+    },
+    "averageScore": 19,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "TZ": {
-    "moodys": {
+    "fitch": {
       "rating": "B+",
-      "outlook": "Stable",
-      "date": "9 June 2023",
-      "grade": "unrated",
-      "score": 0
-    }
+      "outlook": "Positive",
+      "date": "21 August 2026",
+      "grade": "speculative",
+      "score": 8
+    },
+    "averageScore": 8,
+    "overallGrade": "speculative",
+    "isInvestmentGrade": false
   },
   "UA": {
-    "moodys": {
-      "rating": "CCC",
-      "outlook": "Stable",
-      "date": "22 December 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "CCC+",
       "outlook": "Stable",
       "date": "22 January 2026",
       "grade": "speculative",
       "score": 5
     },
-    "averageScore": 5,
+    "moodys": {
+      "rating": "Ca",
+      "outlook": "Stable",
+      "date": "10 February 2023",
+      "grade": "speculative",
+      "score": 2
+    },
+    "fitch": {
+      "rating": "CCC",
+      "outlook": "Stable",
+      "date": "23 October 2026",
+      "grade": "speculative",
+      "score": 4
+    },
+    "averageScore": 3.7,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "UG": {
-    "moodys": {
-      "rating": "B",
-      "outlook": "Stable",
-      "date": "30 August 2024",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "B-",
       "outlook": "Positive",
       "date": "6 October 2023",
       "grade": "speculative",
       "score": 6
     },
-    "averageScore": 6,
+    "moodys": {
+      "rating": "B2",
+      "outlook": "Negative",
+      "date": "18 November 2022",
+      "grade": "speculative",
+      "score": 7
+    },
+    "fitch": {
+      "rating": "B",
+      "outlook": "Stable",
+      "date": "7 August 2026",
+      "grade": "speculative",
+      "score": 7
+    },
+    "averageScore": 6.7,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "US": {
-    "moodys": {
+    "sp": {
       "rating": "AA+",
       "outlook": "Stable",
-      "date": "1 August 2023",
-      "grade": "unrated",
-      "score": 0
+      "date": "5 August 2011",
+      "grade": "investment",
+      "score": 20
+    },
+    "moodys": {
+      "rating": "Aa1",
+      "outlook": "Stable",
+      "date": "16 May 2025",
+      "grade": "investment",
+      "score": 20
     },
     "fitch": {
       "rating": "AA+",
       "outlook": "Stable",
-      "date": "5 August 2011",
+      "date": "13 August 2026",
       "grade": "investment",
       "score": 20
     },
@@ -2496,83 +3472,138 @@
     "isInvestmentGrade": true
   },
   "UY": {
-    "moodys": {
-      "rating": "BBB",
-      "outlook": "Stable",
-      "date": "7 June 2023",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BBB+",
       "outlook": "Stable",
       "date": "26 April 2023",
       "grade": "investment",
       "score": 14
     },
-    "averageScore": 14,
+    "moodys": {
+      "rating": "Baa1",
+      "outlook": "Stable",
+      "date": "15 March 2024",
+      "grade": "investment",
+      "score": 14
+    },
+    "fitch": {
+      "rating": "BBB",
+      "outlook": "Stable",
+      "date": "10 September 2026",
+      "grade": "investment",
+      "score": 13
+    },
+    "averageScore": 13.7,
     "overallGrade": "investment",
     "isInvestmentGrade": true
   },
   "UZ": {
-    "moodys": {
-      "rating": "BB",
-      "outlook": "Positive",
-      "date": "3 June 2026",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BB+",
       "outlook": "Stable",
       "date": "20 November 2026",
       "grade": "speculative",
       "score": 11
     },
-    "averageScore": 11,
+    "moodys": {
+      "rating": "Ba2",
+      "outlook": "Stable",
+      "date": "25 June 2026",
+      "grade": "speculative",
+      "score": 10
+    },
+    "fitch": {
+      "rating": "BB",
+      "outlook": "Positive",
+      "date": "3 June 2026",
+      "grade": "speculative",
+      "score": 10
+    },
+    "averageScore": 10.3,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
-  "VN": {
+  "VC": {
     "moodys": {
-      "rating": "BB+",
+      "rating": "B3",
       "outlook": "Stable",
-      "date": "8 December 2023",
-      "grade": "unrated",
-      "score": 0
+      "date": "1 March 2022",
+      "grade": "speculative",
+      "score": 6
     },
-    "fitch": {
+    "averageScore": 6,
+    "overallGrade": "speculative",
+    "isInvestmentGrade": false
+  },
+  "VE": {
+    "moodys": {
+      "rating": "C",
+      "outlook": "Ratings withdrawn",
+      "date": "9 March 2018",
+      "grade": "default",
+      "score": 1
+    },
+    "averageScore": 1,
+    "overallGrade": "default",
+    "isInvestmentGrade": false
+  },
+  "VN": {
+    "sp": {
       "rating": "BB+",
       "outlook": "Stable",
       "date": "26 May 2022",
       "grade": "speculative",
       "score": 11
     },
-    "averageScore": 11,
+    "moodys": {
+      "rating": "Ba2",
+      "outlook": "Stable",
+      "date": "6 September 2022",
+      "grade": "speculative",
+      "score": 10
+    },
+    "fitch": {
+      "rating": "BB+",
+      "outlook": "Stable",
+      "date": "16 June 2026",
+      "grade": "speculative",
+      "score": 11
+    },
+    "averageScore": 10.7,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   },
   "XK": {
-    "moodys": {
+    "fitch": {
       "rating": "BB-",
       "outlook": "Stable",
-      "date": "6 January 2026",
-      "grade": "unrated",
-      "score": 0
-    }
+      "date": "31 July 2026",
+      "grade": "speculative",
+      "score": 9
+    },
+    "averageScore": 9,
+    "overallGrade": "speculative",
+    "isInvestmentGrade": false
   },
   "ZA": {
-    "moodys": {
-      "rating": "BB-",
-      "outlook": "Stable",
-      "date": "15 December 2021",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "BB",
       "outlook": "Positive",
       "date": "14 November 2025",
+      "grade": "speculative",
+      "score": 10
+    },
+    "moodys": {
+      "rating": "Ba2",
+      "outlook": "Stable",
+      "date": "1 April 2022",
+      "grade": "speculative",
+      "score": 10
+    },
+    "fitch": {
+      "rating": "BB",
+      "outlook": "Stable",
+      "date": "5 June 2026",
       "grade": "speculative",
       "score": 10
     },
@@ -2581,21 +3612,28 @@
     "isInvestmentGrade": false
   },
   "ZM": {
-    "moodys": {
-      "rating": "B-",
-      "outlook": "Stable",
-      "date": "28 November 2025",
-      "grade": "unrated",
-      "score": 0
-    },
-    "fitch": {
+    "sp": {
       "rating": "B-",
       "outlook": "Stable",
       "date": "20 November 2026",
       "grade": "speculative",
       "score": 6
     },
-    "averageScore": 6,
+    "moodys": {
+      "rating": "Caa3",
+      "outlook": "Stable",
+      "date": "21 October 2022",
+      "grade": "speculative",
+      "score": 3
+    },
+    "fitch": {
+      "rating": "B-",
+      "outlook": "Stable",
+      "date": "26 November 2026",
+      "grade": "speculative",
+      "score": 6
+    },
+    "averageScore": 5,
     "overallGrade": "speculative",
     "isInvestmentGrade": false
   }
